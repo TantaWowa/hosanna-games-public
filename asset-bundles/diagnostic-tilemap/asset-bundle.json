@@ -1,0 +1,48 @@
+{
+  "bundleId": "diagnostic-tilemap",
+  "appConfig": "/asset-bundles/diagnostic-tilemap/app.config.json",
+  "assets": [
+    {
+      "key": "tile.fairway",
+      "url": "/asset-bundles/diagnostic-tilemap/images/fairway.png",
+      "fileName": "images/fairway.png",
+      "required": false
+    },
+    {
+      "key": "tile.rough",
+      "url": "/asset-bundles/diagnostic-tilemap/images/rough.png",
+      "fileName": "images/rough.png",
+      "required": false
+    },
+    {
+      "key": "tile.water",
+      "url": "/asset-bundles/diagnostic-tilemap/images/water.png",
+      "fileName": "images/water.png",
+      "required": false
+    },
+    {
+      "key": "tile.wall",
+      "url": "/asset-bundles/diagnostic-tilemap/images/wall.png",
+      "fileName": "images/wall.png",
+      "required": false
+    },
+    {
+      "key": "tile.flower",
+      "url": "/asset-bundles/diagnostic-tilemap/images/flower.png",
+      "fileName": "images/flower.png",
+      "required": false
+    },
+    {
+      "key": "tile.tee",
+      "url": "/asset-bundles/diagnostic-tilemap/images/tee.png",
+      "fileName": "images/tee.png",
+      "required": false
+    },
+    {
+      "key": "diagnostic-tilemap.music",
+      "url": "/asset-bundles/diagnostic-tilemap/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "extends": "./tsconfig.roku.json",
+  "include": [
+    "./src/hosanna-ui/globals.d.ts",
+    "src/hosanna-bridge-core/**/*.ts",
+    "src/hosanna-bridge-targets/common/lib/**/*.ts",
+    "src/hosanna-game/**/*.ts",
+    "src/hosanna-game-examples/**/*.ts",
+    "src/sample-platform/roku-game/**/*.ts"
+  ],
+  "compilerOptions": {
+    "noResolve": false,
+    "paths": {
+      "@hs-platform/PlatformAppInitializer": [
+        "./src/hosanna-ui/targets/roku/app/AppInitializer.roku.ts"
+      ],
+      "@hs-platform/PlatformTaskAppInitializer": [
+        "./src/hosanna-ui/targets/roku/app/TaskAppInitializer.roku.ts"
+      ],
+      "@hs-generated/AsyncManager-generated-map": [
+        "./src/hosanna-game/platform/roku/AsyncManager-generated-map.roku-game.ts"
+      ],
+      "@hs-generated-async/AsyncManager-generated-map": [
+        "./src/hosanna-game/platform/roku/AsyncManager-generated-map.roku-game.ts"
+      ],
+      "@hs-src/*": [
+        "./src/*"
+      ]
+    }
+  },
+  "exclude": [
+    "node_modules",
+    "**/node_modules",
+    "node_modules/**/*",
+    "**/remote-debug-server/**/*",
+    "src/hosanna-ui-examples/**",
+    "src-generated/**",
+    "**/*.test.ts",
+    "src/**/*.test.ts",
+    "**/*.spec.ts",
+    "src/**/*.spec.ts",
+    "src/**/web/*.*",
+    "**/tests",
+    "src/tests/**/*.ts",
+    "src/brs-tests/*/*.ts",
+    "**/web/*",
+    "**/web/*.*",
+    "**/web/**/*.*",
+    "**/web/**/*",
+    "**/hosanna-bridge-targets/web/**/*",
+    "**/play/*",
+    "**/play/*.*",
+    "**/play/**/*.*",
+    "**/play/**/*",
+    "**/common-native/*",
+    "**/common-native/*.*",
+    "**/common-native/**/*.*",
+    "**/common-native/**/*",
+    "**/vite*.*",
+    "**/vite*.d.ts",
+    "**/vite-plugins/**/*.*",
+    "src/index.ts",
+    "**/test-utils.ts",
+    "**/doc-runner*.*",
+    "./src-generated/types/*.ts",
+    "./src-generated/types/**/*.ts",
+    "src/__test__"
+  ]
+}

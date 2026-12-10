@@ -1,0 +1,12 @@
+{
+  "bundleId": "diagnostic-text",
+  "appConfig": "/asset-bundles/diagnostic-text/app.config.json",
+  "assets": [
+    {
+      "key": "diagnostic-text.music",
+      "url": "/asset-bundles/diagnostic-text/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    }
+  ]
+}

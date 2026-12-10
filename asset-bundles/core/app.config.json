@@ -1,0 +1,17 @@
+{
+  "$schema": "../hosanna-style-schema.json",
+  "rows": {},
+  "translations": {
+    "en": {}
+  },
+  "cells": {},
+  "theme": {
+    "colors": {},
+    "fonts": {}
+  },
+  "controls": {},
+  "game.example.core": {
+    "assetBundleId": "core",
+    "title": "Game Menu Core"
+  }
+}

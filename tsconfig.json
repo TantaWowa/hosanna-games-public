@@ -1,0 +1,72 @@
+{
+  "compilerOptions": {
+    "target": "ES2016",
+    "forceConsistentCasingInFileNames": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "lib": [
+      "ES2020",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "strict": true,
+    "noFallthroughCasesInSwitch": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "sourceMap": true,
+    "paths": {
+      "@hs-platform/PlatformAppInitializer": [
+        "./src/hosanna-ui/targets/web/app/AppInitializer.web.ts"
+      ],
+      "@hs-platform/PlatformTaskAppInitializer": [
+        "./src/hosanna-ui/targets/web/app/TaskAppInitializer.web.ts"
+      ],
+      "@hs-generated-async/*": [
+        "./src-generated/async/*"
+      ],
+      "@hs-generated/*": [
+        "./src-generated/types/*"
+      ],
+      "@hs-generated-reflection/*": [
+        "./src-generated/reflection/*"
+      ],
+      "@hs-src/*": [
+        "./src/*"
+      ],
+      "@hs-platform/PlatformSGVideo": [
+        "./src/hosanna-bridge-targets/web/sg/WebSGVideo.ts"
+      ],
+      "@hs-platform/PlatformVideoSlot": [
+        "./src/hosanna-bridge-targets/web/sg/WebVideoSlot.ts"
+      ],
+      "@hs-platform/PlatformRoAudioGuide": [
+        "./src/hosanna-bridge-targets/web/brs/WebRoAudioGuide.ts"
+      ],
+      "@hs-platform/PlatformRoDeviceInfo": [
+        "./src/hosanna-bridge-targets/web/brs/WebRoDeviceInfo.ts"
+      ],
+      "@hs-platform/PlatformWebVideoRuntime": [
+        "./src/hosanna-bridge-targets/web/lib/video/WebVideoRuntime.browser.ts"
+      ]
+    }
+  },
+  "include": [
+    "./src"
+  ],
+  "exclude": [
+    "./_old-src",
+    "node_modules",
+    "**/roku/**/*",
+    "**/hosanna-bridge-targets/roku/**/*"
+  ],
+  "ts-node": {
+    "compiler": "typescript"
+  }
+}

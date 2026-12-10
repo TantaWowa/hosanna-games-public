@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "defaults": {
+    "appName": "hosanna-games-public",
+    "vitePort": 5180,
+    "platforms": {
+      "web": {
+        "target": "web",
+        "vitePort": 5180
+      },
+      "roku": {
+        "target": "device",
+        "hsconfig": "platforms/hsconfig-roku.dev.json"
+      }
+    }
+  }
+}

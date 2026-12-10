@@ -1,0 +1,162 @@
+{
+  "bundleId": "hosantris",
+  "appConfig": "/asset-bundles/hosantris/app.config.json",
+  "assets": [
+    {
+      "key": "background",
+      "url": "/asset-bundles/hosantris/images/background-space.png",
+      "fileName": "background-space.png",
+      "required": false
+    },
+    {
+      "key": "background.parallaxFar",
+      "url": "/asset-bundles/hosantris/images/parallax-far.png",
+      "fileName": "parallax-far.png",
+      "required": false
+    },
+    {
+      "key": "background.parallaxStars",
+      "url": "/asset-bundles/hosantris/images/parallax-stars.png",
+      "fileName": "parallax-stars.png",
+      "required": false
+    },
+    {
+      "key": "background.parallaxPlanet",
+      "url": "/asset-bundles/hosantris/images/parallax-planet.png",
+      "fileName": "parallax-planet.png",
+      "required": false
+    },
+    {
+      "key": "background.parallaxNear",
+      "url": "/asset-bundles/hosantris/images/parallax-near.png",
+      "fileName": "parallax-near.png",
+      "required": false
+    },
+    {
+      "key": "logo",
+      "url": "/asset-bundles/hosantris/images/hosantris-logo.png",
+      "fileName": "hosantris-logo.png",
+      "required": false
+    },
+    {
+      "key": "board.frame",
+      "url": "/asset-bundles/hosantris/images/board-frame.png",
+      "fileName": "board-frame.png",
+      "required": false
+    },
+    {
+      "key": "board.fill",
+      "url": "/asset-bundles/hosantris/images/board-fill.png",
+      "fileName": "board-fill.png",
+      "required": false
+    },
+    {
+      "key": "line.flash",
+      "url": "/asset-bundles/hosantris/images/line-flash.png",
+      "fileName": "line-flash.png",
+      "required": false
+    },
+    {
+      "key": "next.panel",
+      "url": "/asset-bundles/hosantris/images/next-panel.png",
+      "fileName": "next-panel.png",
+      "required": false
+    },
+    {
+      "key": "score.panel",
+      "url": "/asset-bundles/hosantris/images/score-panel.png",
+      "fileName": "score-panel.png",
+      "required": false
+    },
+    {
+      "key": "block.cyan",
+      "url": "/asset-bundles/hosantris/images/block-cyan.png",
+      "fileName": "block-cyan.png",
+      "required": false
+    },
+    {
+      "key": "block.blue",
+      "url": "/asset-bundles/hosantris/images/block-blue.png",
+      "fileName": "block-blue.png",
+      "required": false
+    },
+    {
+      "key": "block.orange",
+      "url": "/asset-bundles/hosantris/images/block-orange.png",
+      "fileName": "block-orange.png",
+      "required": false
+    },
+    {
+      "key": "block.yellow",
+      "url": "/asset-bundles/hosantris/images/block-yellow.png",
+      "fileName": "block-yellow.png",
+      "required": false
+    },
+    {
+      "key": "block.green",
+      "url": "/asset-bundles/hosantris/images/block-green.png",
+      "fileName": "block-green.png",
+      "required": false
+    },
+    {
+      "key": "block.purple",
+      "url": "/asset-bundles/hosantris/images/block-purple.png",
+      "fileName": "block-purple.png",
+      "required": false
+    },
+    {
+      "key": "block.red",
+      "url": "/asset-bundles/hosantris/images/block-red.png",
+      "fileName": "block-red.png",
+      "required": false
+    },
+    {
+      "key": "block.ghost",
+      "url": "/asset-bundles/hosantris/images/block-ghost.png",
+      "fileName": "block-ghost.png",
+      "required": false
+    },
+    {
+      "key": "hosantris.music",
+      "url": "/asset-bundles/hosantris/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    },
+    {
+      "key": "hosantris.move",
+      "url": "/asset-bundles/hosantris/audio/move.wav",
+      "fileName": "audio/move.wav",
+      "required": false
+    },
+    {
+      "key": "hosantris.rotate",
+      "url": "/asset-bundles/hosantris/audio/rotate.wav",
+      "fileName": "audio/rotate.wav",
+      "required": false
+    },
+    {
+      "key": "hosantris.lock",
+      "url": "/asset-bundles/hosantris/audio/lock.wav",
+      "fileName": "audio/lock.wav",
+      "required": false
+    },
+    {
+      "key": "hosantris.clear",
+      "url": "/asset-bundles/hosantris/audio/clear.wav",
+      "fileName": "audio/clear.wav",
+      "required": false
+    },
+    {
+      "key": "hosantris.down",
+      "url": "/asset-bundles/hosantris/audio/down.wav",
+      "fileName": "audio/down.wav",
+      "required": false
+    },
+    {
+      "key": "hosantris.gameOver",
+      "url": "/asset-bundles/hosantris/audio/game-over.wav",
+      "fileName": "audio/game-over.wav",
+      "required": false
+    }
+  ]
+}

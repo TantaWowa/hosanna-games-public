@@ -1,0 +1,72 @@
+{
+  "bundleId": "sound-rig",
+  "appConfig": "/asset-bundles/sound-rig/app.config.json",
+  "assets": [
+    {
+      "key": "audio.background",
+      "url": "/asset-bundles/sound-rig/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    },
+    {
+      "key": "audio.sfx1",
+      "url": "/asset-bundles/sound-rig/audio/sfx-1.wav",
+      "fileName": "audio/sfx-1.wav",
+      "required": true
+    },
+    {
+      "key": "audio.sfx2",
+      "url": "/asset-bundles/sound-rig/audio/sfx-2.wav",
+      "fileName": "audio/sfx-2.wav",
+      "required": true
+    },
+    {
+      "key": "audio.sfx3",
+      "url": "/asset-bundles/sound-rig/audio/sfx-3.wav",
+      "fileName": "audio/sfx-3.wav",
+      "required": true
+    },
+    {
+      "key": "audio.sfx4",
+      "url": "/asset-bundles/sound-rig/audio/sfx-4.wav",
+      "fileName": "audio/sfx-4.wav",
+      "required": true
+    },
+    {
+      "key": "audio.sfx5",
+      "url": "/asset-bundles/sound-rig/audio/sfx-5.wav",
+      "fileName": "audio/sfx-5.wav",
+      "required": true
+    },
+    {
+      "key": "audio.sfx6",
+      "url": "/asset-bundles/sound-rig/audio/sfx-6.wav",
+      "fileName": "audio/sfx-6.wav",
+      "required": true
+    },
+    {
+      "key": "audio.sfx7",
+      "url": "/asset-bundles/sound-rig/audio/sfx-7.wav",
+      "fileName": "audio/sfx-7.wav",
+      "required": true
+    },
+    {
+      "key": "audio.sfx8",
+      "url": "/asset-bundles/sound-rig/audio/sfx-8.wav",
+      "fileName": "audio/sfx-8.wav",
+      "required": true
+    },
+    {
+      "key": "audio.sfx9",
+      "url": "/asset-bundles/sound-rig/audio/sfx-9.wav",
+      "fileName": "audio/sfx-9.wav",
+      "required": true
+    },
+    {
+      "key": "audio.sfx10",
+      "url": "/asset-bundles/sound-rig/audio/sfx-10.wav",
+      "fileName": "audio/sfx-10.wav",
+      "required": true
+    }
+  ]
+}

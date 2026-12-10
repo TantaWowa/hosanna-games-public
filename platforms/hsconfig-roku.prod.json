@@ -1,0 +1,180 @@
+{
+  "isVirtualBuild": false,
+  "isWritingFiles": true,
+  "generateReflectionData": true,
+  "logLevel": "info",
+  "outDir": "./out/roku-game/pkg/source",
+  "files": [
+    "src/hosanna-bridge-core/**/*.ts",
+    "src/hosanna-bridge-targets/common/sg-api.ts",
+    "src/hosanna-bridge-targets/common/lib/RokuSystemService.ts",
+    "src/hosanna-game/**/*.ts",
+    "src/hosanna-game-examples/**/*.ts",
+    "src/sample-platform/roku-game/**/*.ts"
+  ],
+  "staticFiles": [
+    {
+      "src": "platforms/roku-game/main.brs",
+      "dest": "main.brs"
+    },
+    {
+      "src": "platforms/roku-game/manifest",
+      "dest": "../manifest"
+    },
+    {
+      "src": "assets/meta/build-config.json",
+      "dest": "../assets/meta/build-config.json"
+    },
+    {
+      "src": "assets/meta/app.config.json",
+      "dest": "../assets/meta/app.config.json"
+    },
+    {
+      "src": "asset-bundles/hosanaptor/fonts",
+      "dest": "../asset-bundles/hosanaptor/fonts"
+    },
+    {
+      "src": "platforms/roku-game/RokuControlHttpServer.brs",
+      "dest": "RokuControlHttpServer.brs"
+    },
+    {
+      "src": "assets/controller/controller.html",
+      "dest": "../assets/controller/controller.html"
+    },
+    {
+      "src": "assets/controller/controller.css",
+      "dest": "../assets/controller/controller.css"
+    },
+    {
+      "src": "assets/controller/controller.js",
+      "dest": "../assets/controller/controller.js"
+    }
+  ],
+  "tsConfig": "./tsconfig.roku-game.json",
+  "rootDir": "..",
+  "cwd": "..",
+  "excludedFiles": [
+    "dist",
+    "dist/**",
+    "dist/**/*",
+    "**/dist",
+    "**/dist/**",
+    "**/dist/**/*",
+    "remote-debugging",
+    "remote-debugging/**",
+    "remote-debugging/**/*",
+    "**/remote-debugging",
+    "**/remote-debugging/**",
+    "**/remote-debugging/**/*",
+    "src/game.ts",
+    "src/hosanna-bridge-http",
+    "src/hosanna-bridge-http/**",
+    "src/hosanna-bridge-http/**/*",
+    "src/hosanna-ui/app-roku",
+    "src/hosanna-ui/app-roku/**",
+    "src/hosanna-ui/app-roku/**/*",
+    "src/hosanna-ui/lib/assets/AssetBundleManager.ts",
+    "src/hosanna-game/index.ts",
+    "src/hosanna-game-examples/color-blend",
+    "src/hosanna-game-examples/color-blend/**",
+    "src/hosanna-game-examples/color-blend/**/*",
+    "src/hosanna-game-examples/parallax-tilemap",
+    "src/hosanna-game-examples/parallax-tilemap/**",
+    "src/hosanna-game-examples/parallax-tilemap/**/*",
+    "src/hosanna-ui-examples",
+    "src/hosanna-ui-examples/**",
+    "src/hosanna-ui-examples/**/*",
+    "src-generated/async/AsyncManager-generated-map.ts",
+    "src-generated/runtime/hosanna-ui-examples",
+    "src-generated/runtime/hosanna-ui-examples/**",
+    "src-generated/runtime/hosanna-ui-examples/**/*",
+    "src-generated/types",
+    "src-generated/types/**",
+    "src-generated/types/**/*",
+    "**/node_modules",
+    "**/node_modules/*",
+    "**/node_modules/**",
+    "**/node_modules/**/*",
+    "**/remote-debug-server/**/*",
+    "**/*.test.ts",
+    "**/*.spec.ts",
+    "**/tests",
+    "src/tests/**/*.ts",
+    "src/brs-tests/*/*.ts",
+    "src/__test__",
+    "src/__test__/**",
+    "src/__test__/**/*",
+    "**/web/*",
+    "**/web/*.*",
+    "**/web/**/*.*",
+    "**/web/**",
+    "**/common-native",
+    "**/common-native/*",
+    "**/common-native/*.*",
+    "**/common-native/**/*.*",
+    "**/common-native/**/*",
+    "**/hosanna-bridge-targets/web/**/*",
+    "**/play",
+    "**/play/*",
+    "**/play/*.*",
+    "**/play/**/*.*",
+    "**/play/**/*",
+    "**/vite*.*",
+    "**/vite*.d.ts",
+    "**/vite-plugins",
+    "**/vite-plugins/**",
+    "**/vite-plugins/**/*",
+    "src/index.ts",
+    "**/test-utils.ts",
+    "**/doc-runner*.*",
+    "**/.idea/**",
+    "**/out/**",
+    "**/platforms/roku/out/**",
+    "**/*.roku-deploy-staging/**",
+    "**/roku/out/**",
+    "platforms/roku/out/**",
+    "**/platforms/**/out/**"
+  ],
+  "transpileOptions": {
+    "indent": true,
+    "generateIndividualSourceWhenBundling": true,
+    "includeComments": false,
+    "logLevel": "off",
+    "emitConsoleFilePathPrintStatements": false,
+    "remoteLogging": false,
+    "optimizeExpressionLowering": true
+  },
+  "sourceGenerationOptions": {
+    "platform": "roku",
+    "sourceMode": "bundle",
+    "maxLines": 20000,
+    "maxKb": 400,
+    "bundlePath": "",
+    "bundleFileTemplate": "source_${index}.brs",
+    "xmlScriptTemplates": []
+  },
+  "buildFlags": {
+    "ROKU": true,
+    "WEB": false,
+    "DEV": false,
+    "TELEMETRY": false,
+    "REMOTE_DEBUG_CV_RECORDING": false,
+    "REMOTE_DEBUG_SCREEN_RECORDING": false,
+    "REMOTE_LOGGING": false,
+    "SCROLL_JANK_TELEMETRY": false,
+    "ROKU_RENDER_LOOP_EVENT": false,
+    "ROKU_RENDER_LOOP_MAIN_THREAD": false,
+    "PERF_TRACE_CV": false,
+    "PERF_LOG_CV": false
+  },
+  "diagnosticFilters": [
+    "HS-1038",
+    "HS-1058",
+    "HS-1037",
+    "HS-1097",
+    "HS-1100",
+    "HS-1113",
+    "HS-1112",
+    "HS-1099"
+  ]
+}

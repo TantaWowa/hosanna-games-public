@@ -1,0 +1,9 @@
+{
+  "remoteDebug": {
+    "isEnabled": true,
+    "isStartServerByDefault": true
+  },
+  "mcp": {
+    "isEnabled": true
+  }
+}

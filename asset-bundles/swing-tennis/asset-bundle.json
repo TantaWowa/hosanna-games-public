@@ -1,0 +1,48 @@
+{
+  "bundleId": "swing-tennis",
+  "appConfig": "/asset-bundles/swing-tennis/app.config.json",
+  "assets": [
+    {
+      "key": "court.background",
+      "url": "/asset-bundles/swing-tennis/images/tennis-court.png",
+      "fileName": "tennis-court.png",
+      "required": false
+    },
+    {
+      "key": "player.near",
+      "url": "/asset-bundles/swing-tennis/images/tennis-player-near.png",
+      "fileName": "tennis-player-near.png",
+      "required": false
+    },
+    {
+      "key": "player.partner",
+      "url": "/asset-bundles/swing-tennis/images/tennis-player-partner.png",
+      "fileName": "tennis-player-partner.png",
+      "required": false
+    },
+    {
+      "key": "player.far",
+      "url": "/asset-bundles/swing-tennis/images/tennis-player-far.png",
+      "fileName": "tennis-player-far.png",
+      "required": false
+    },
+    {
+      "key": "ball.spritesheet",
+      "url": "/asset-bundles/swing-tennis/images/tennis-ball.png",
+      "fileName": "tennis-ball.png",
+      "required": false
+    },
+    {
+      "key": "zone.spritesheet",
+      "url": "/asset-bundles/swing-tennis/images/tennis-zone.png",
+      "fileName": "tennis-zone.png",
+      "required": false
+    },
+    {
+      "key": "swing-tennis.music",
+      "url": "/asset-bundles/swing-tennis/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    }
+  ]
+}

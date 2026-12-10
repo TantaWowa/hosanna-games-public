@@ -1,0 +1,259 @@
+{
+  "bundleId": "hosanario",
+  "version": "2",
+  "appConfig": "/asset-bundles/hosanario/app.config.json",
+  "assets": [
+    {
+      "key": "background",
+      "url": "/asset-bundles/hosanario/images/background.png",
+      "fileName": "background.png",
+      "required": false
+    },
+    {
+      "key": "parallax.sky",
+      "url": "/asset-bundles/hosanario/images/parallax-sky.png",
+      "fileName": "parallax-sky.png",
+      "required": false
+    },
+    {
+      "key": "parallax.hills",
+      "url": "/asset-bundles/hosanario/images/parallax-hills.png",
+      "fileName": "parallax-hills.png",
+      "required": false
+    },
+    {
+      "key": "tile.cloudSmall",
+      "url": "/asset-bundles/hosanario/images/tile-cloud-small.png",
+      "fileName": "tile-cloud-small.png",
+      "required": false
+    },
+    {
+      "key": "tile.cloudLarge",
+      "url": "/asset-bundles/hosanario/images/tile-cloud-large.png",
+      "fileName": "tile-cloud-large.png",
+      "required": false
+    },
+    {
+      "key": "tile.floor",
+      "url": "/asset-bundles/hosanario/images/tile-floor.png",
+      "fileName": "tile-floor.png",
+      "required": false
+    },
+    {
+      "key": "tile.block",
+      "url": "/asset-bundles/hosanario/images/tile-block.png",
+      "fileName": "tile-block.png",
+      "required": false
+    },
+    {
+      "key": "coin",
+      "url": "/asset-bundles/hosanario/images/coin.png",
+      "fileName": "coin.png",
+      "required": false
+    },
+    {
+      "key": "enemy.walker",
+      "url": "/asset-bundles/hosanario/images/enemy-walker.png",
+      "fileName": "enemy-walker.png",
+      "required": false
+    },
+    {
+      "key": "enemy.flyer",
+      "url": "/asset-bundles/hosanario/images/enemy-flyer.png",
+      "fileName": "enemy-flyer.png",
+      "required": false
+    },
+    {
+      "key": "goal",
+      "url": "/asset-bundles/hosanario/images/goal.png",
+      "fileName": "goal.png",
+      "required": false
+    },
+    {
+      "key": "player.spritesheet",
+      "url": "/asset-bundles/hosanario/images/player-spritesheet.png",
+      "fileName": "player-spritesheet.png",
+      "required": false
+    },
+    {
+      "key": "player.idle",
+      "url": "/asset-bundles/hosanario/images/player-idle.png",
+      "fileName": "player-idle.png",
+      "required": false
+    },
+    {
+      "key": "player.run1",
+      "url": "/asset-bundles/hosanario/images/player-run-1.png",
+      "fileName": "player-run-1.png",
+      "required": false
+    },
+    {
+      "key": "player.run2",
+      "url": "/asset-bundles/hosanario/images/player-run-2.png",
+      "fileName": "player-run-2.png",
+      "required": false
+    },
+    {
+      "key": "player.jump",
+      "url": "/asset-bundles/hosanario/images/player-jump.png",
+      "fileName": "player-jump.png",
+      "required": false
+    },
+    {
+      "key": "player.fall",
+      "url": "/asset-bundles/hosanario/images/player-fall.png",
+      "fileName": "player-fall.png",
+      "required": false
+    },
+    {
+      "key": "player.dead",
+      "url": "/asset-bundles/hosanario/images/player-dead.png",
+      "fileName": "player-dead.png",
+      "required": false
+    },
+    {
+      "key": "hosanario.jump",
+      "url": "/asset-bundles/hosanario/audio/jump.wav",
+      "fileName": "jump.wav",
+      "required": false
+    },
+    {
+      "key": "hosanario.land",
+      "url": "/asset-bundles/hosanario/audio/land.wav",
+      "fileName": "land.wav",
+      "required": false
+    },
+    {
+      "key": "hosanario.stomp",
+      "url": "/asset-bundles/hosanario/audio/stomp.wav",
+      "fileName": "stomp.wav",
+      "required": false
+    },
+    {
+      "key": "hosanario.death",
+      "url": "/asset-bundles/hosanario/audio/death.wav",
+      "fileName": "death.wav",
+      "required": false
+    },
+    {
+      "key": "hosanario.coin",
+      "url": "/asset-bundles/hosanario/audio/coin.wav",
+      "fileName": "coin.wav",
+      "required": false
+    },
+    {
+      "key": "hosanario.win",
+      "url": "/asset-bundles/hosanario/audio/win.wav",
+      "fileName": "win.wav",
+      "required": false
+    },
+    {
+      "key": "hosanario.music",
+      "url": "/asset-bundles/hosanario/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    },
+    {
+      "key": "player.run3",
+      "url": "/asset-bundles/hosanario/images/player-run-3.png",
+      "fileName": "player-run-3.png",
+      "required": false
+    },
+    {
+      "key": "player.run4",
+      "url": "/asset-bundles/hosanario/images/player-run-4.png",
+      "fileName": "player-run-4.png",
+      "required": false
+    },
+    {
+      "key": "sky",
+      "url": "/asset-bundles/hosanario/images/sky.png",
+      "fileName": "sky-v3.png",
+      "required": false
+    },
+    {
+      "key": "hills-strip",
+      "url": "/asset-bundles/hosanario/images/hills-strip.png",
+      "fileName": "hills-strip-v3.png",
+      "required": false
+    },
+    {
+      "key": "clouds-strip",
+      "url": "/asset-bundles/hosanario/images/clouds-strip.png",
+      "fileName": "clouds-strip-v3.png",
+      "required": false
+    },
+    {
+      "key": "tile-atlas",
+      "url": "/asset-bundles/hosanario/images/tile-atlas.png",
+      "fileName": "tile-atlas.png",
+      "required": false
+    },
+    {
+      "key": "player-atlas",
+      "url": "/asset-bundles/hosanario/images/player-atlas.png",
+      "fileName": "player-atlas.png",
+      "required": false
+    },
+    {
+      "key": "checkpoint",
+      "url": "/asset-bundles/hosanario/images/checkpoint.png",
+      "fileName": "checkpoint.png",
+      "required": false
+    },
+    {
+      "key": "platform",
+      "url": "/asset-bundles/hosanario/images/platform.png",
+      "fileName": "platform.png",
+      "required": false
+    },
+    {
+      "key": "hosanario.levels.level-1",
+      "url": "/asset-bundles/hosanario/levels/level-1.json",
+      "fileName": "levels/level-1-v8.json",
+      "required": false
+    },
+    {
+      "key": "hosanario.levels.level-2",
+      "url": "/asset-bundles/hosanario/levels/level-2.json",
+      "fileName": "levels/level-2-v8.json",
+      "required": false
+    },
+    {
+      "key": "hosanario.levels.level-3",
+      "url": "/asset-bundles/hosanario/levels/level-3.json",
+      "fileName": "levels/level-3-v8.json",
+      "required": false
+    },
+    {
+      "key": "hosanario.checkpoint",
+      "url": "/asset-bundles/hosanario/audio/checkpoint.wav",
+      "fileName": "checkpoint.wav",
+      "required": false
+    },
+    {
+      "key": "hosanario.life-lost",
+      "url": "/asset-bundles/hosanario/audio/life-lost.wav",
+      "fileName": "life-lost.wav",
+      "required": false
+    },
+    {
+      "key": "hosanario.game-over",
+      "url": "/asset-bundles/hosanario/audio/game-over.wav",
+      "fileName": "game-over.wav",
+      "required": false
+    },
+    {
+      "key": "enemy-atlas",
+      "url": "/asset-bundles/hosanario/images/enemy-atlas.png",
+      "fileName": "enemy-atlas.png",
+      "required": false
+    },
+    {
+      "key": "water-strip",
+      "url": "/asset-bundles/hosanario/images/water-strip.png",
+      "fileName": "water-strip-v2.png",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "remoteDebug": {
+    "isEnabled": false
+  },
+  "mcp": {
+    "isEnabled": false
+  },
+  "game": {
+    "assetBaseUrl": "https://hosanna-game-assets.vercel.app"
+  }
+}

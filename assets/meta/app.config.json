@@ -1,0 +1,114 @@
+{
+  "$schema": "./hosanna-style-schema.json",
+  "app": {
+    "language": "en"
+  },
+  "appSettings": {
+    "backgroundRectangleColor": "#0F172A"
+  },
+  "game": {
+    "ui": {
+      "Button": {
+        "default": {
+          "backgroundColor": "#1F2937",
+          "focusedBackgroundColor": "#FACC15",
+          "borderColor": "#475569",
+          "focusedBorderColor": "#FFFFFF",
+          "color": "#FFFFFF",
+          "focusedColor": "#0F172A",
+          "fontFamily": "Arial",
+          "fontSize": 30,
+          "bold": true,
+          "paddingX": 28
+        }
+      },
+      "Checkbox": {
+        "default": {
+          "boxColor": "#334155",
+          "focusedBoxColor": "#FACC15",
+          "color": "#FFFFFF",
+          "checkColor": "#0F172A",
+          "fontSize": 26
+        }
+      },
+      "HGroup": {
+        "default": {
+          "spacing": 12,
+          "padding": 0
+        }
+      },
+      "Label": {
+        "default": {
+          "color": "#FFFFFF",
+          "fontFamily": "Arial",
+          "fontSize": 28
+        },
+        "body": {
+          "$extends": "game.ui.Label.default",
+          "color": "#CBD5E1",
+          "fontSize": 24
+        },
+        "muted": {
+          "$extends": "game.ui.Label.default",
+          "color": "#94A3B8",
+          "fontSize": 22
+        },
+        "title": {
+          "$extends": "game.ui.Label.default",
+          "color": "#FFFFFF",
+          "fontSize": 46,
+          "bold": true
+        },
+        "warning": {
+          "$extends": "game.ui.Label.default",
+          "color": "#FACC15",
+          "fontSize": 24,
+          "bold": true
+        }
+      },
+      "TextInput": {
+        "default": {
+          "backgroundColor": "#0F172A",
+          "focusedBackgroundColor": "#1E293B",
+          "color": "#FFFFFF",
+          "placeholderColor": "#94A3B8",
+          "fontSize": 26
+        }
+      },
+      "VGroup": {
+        "default": {
+          "spacing": 12,
+          "padding": 0
+        }
+      }
+    },
+    "menu": {
+      "Button": {
+        "default": {
+          "$extends": "game.ui.Button.default",
+          "width": 520,
+          "height": 54,
+          "backgroundColor": "#172033",
+          "focusedBackgroundColor": "#FACC15"
+        }
+      }
+    }
+  },
+  "nodePoolPristineDefaults": {
+    "*": {
+      "clippingRect": [-1000000000, -1000000000, 2147483000, 2147483000]
+    },
+    "Poster": {
+      "bitmapMargins": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    "Video": {
+      "audioSelectionPreferences": [],
+      "subtitleSelectionPreferences": []
+    }
+  }
+}

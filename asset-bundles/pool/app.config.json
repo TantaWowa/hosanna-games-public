@@ -1,0 +1,17 @@
+{
+  "$schema": "../hosanna-style-schema.json",
+  "rows": {},
+  "translations": {
+    "en": {}
+  },
+  "cells": {},
+  "theme": {
+    "colors": {},
+    "fonts": {}
+  },
+  "controls": {},
+  "game.example.pool": {
+    "assetBundleId": "pool",
+    "title": "Pool"
+  }
+}

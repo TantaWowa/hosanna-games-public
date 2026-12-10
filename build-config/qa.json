@@ -1,0 +1,10 @@
+{
+  "env": "qa",
+  "remoteDebug": {
+    "isEnabled": false,
+    "isStartServerByDefault": false
+  },
+  "mcp": {
+    "isEnabled": false
+  }
+}

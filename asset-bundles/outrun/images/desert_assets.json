@@ -1,0 +1,74 @@
+[
+  {
+    "filename": "desert_sky_1920x420.png",
+    "frameWidth": 1920,
+    "frameHeight": 420,
+    "columns": 1,
+    "rows": 1,
+    "frameCount": 1,
+    "purpose": "Opaque top-of-screen Amiga-style desert sky backdrop with chunky clouds."
+  },
+  {
+    "filename": "desert_mountains_1920x260.png",
+    "frameWidth": 1920,
+    "frameHeight": 260,
+    "columns": 1,
+    "rows": 1,
+    "frameCount": 1,
+    "purpose": "Transparent tan mountain horizon layer for pseudo-3D desert stage."
+  },
+  {
+    "filename": "desert_far_sand_bands_1920x260.png",
+    "frameWidth": 1920,
+    "frameHeight": 260,
+    "columns": 1,
+    "rows": 1,
+    "frameCount": 1,
+    "purpose": "Far flat desert floor bands behind the road, no road baked in."
+  },
+  {
+    "filename": "desert_road_strips.png",
+    "frameWidth": 960,
+    "frameHeight": 16,
+    "columns": 1,
+    "rows": 48,
+    "frameCount": 48,
+    "purpose": "48 straight transparent dusty road-strip frames, farthest at frame 0 and nearest at frame 47."
+  },
+  {
+    "filename": "desert_sand_overlay_strips.png",
+    "frameWidth": 1920,
+    "frameHeight": 12,
+    "columns": 1,
+    "rows": 24,
+    "frameCount": 24,
+    "purpose": "24 transparent horizontal sand/dust motion overlay strips."
+  },
+  {
+    "filename": "desert_scenery_sprites.png",
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "columns": 8,
+    "rows": 2,
+    "frameCount": 16,
+    "purpose": "16 desert scenery and traffic sprites in 8x2 layout."
+  },
+  {
+    "filename": "player_red_sports_car.png",
+    "frameWidth": 192,
+    "frameHeight": 168,
+    "columns": 3,
+    "rows": 1,
+    "frameCount": 3,
+    "purpose": "Rear-view red sports car player sheet: leaning left, straight, leaning right."
+  },
+  {
+    "filename": "traffic_cars.png",
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "columns": 4,
+    "rows": 1,
+    "frameCount": 4,
+    "purpose": "Four small rear-view/side-rear traffic cars, no logos."
+  }
+]

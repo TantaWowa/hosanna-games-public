@@ -1,0 +1,247 @@
+{
+  "bundleId": "core",
+  "version": "6",
+  "appConfig": "/asset-bundles/core/app.config.json",
+  "assets": [
+    {
+      "key": "menu.screenshot.vertical-shooter",
+      "url": "/asset-bundles/core/menu/screenshots/vertical-shooter.png",
+      "fileName": "menu/screenshots/vertical-shooter.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.vertical-shooter",
+      "url": "/asset-bundles/core/menu/logos/vertical-shooter.png",
+      "fileName": "menu/logos/vertical-shooter.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.hosanario",
+      "url": "/asset-bundles/core/menu/screenshots/hosanario.png",
+      "fileName": "menu/screenshots/hosanario.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.hosanario",
+      "url": "/asset-bundles/core/menu/logos/hosanario.png",
+      "fileName": "menu/logos/hosanario.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.hosanaptor",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/background-1.jpg",
+      "fileName": "menu/screenshots/hosanaptor.jpg",
+      "required": true
+    },
+    {
+      "key": "menu.logo.hosanaptor",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/player-full-upgrade.png",
+      "fileName": "menu/logos/hosanaptor.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.hosanna-blaster",
+      "url": "/asset-bundles/core/menu/screenshots/hosanna-blaster.png",
+      "fileName": "menu/screenshots/hosanna-blaster.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.hosanna-blaster",
+      "url": "/asset-bundles/core/menu/logos/hosanna-blaster.png",
+      "fileName": "menu/logos/hosanna-blaster.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.hosantris",
+      "url": "/asset-bundles/core/menu/screenshots/hosantris.png",
+      "fileName": "menu/screenshots/hosantris.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.hosantris",
+      "url": "/asset-bundles/core/menu/logos/hosantris.png",
+      "fileName": "menu/logos/hosantris.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.rampage-city",
+      "url": "/asset-bundles/core/menu/screenshots/rampage-city.png",
+      "fileName": "menu/screenshots/rampage-city.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.rampage-city",
+      "url": "/asset-bundles/core/menu/logos/rampage-city.png",
+      "fileName": "menu/logos/rampage-city.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.mini-golf",
+      "url": "/asset-bundles/core/menu/screenshots/mini-golf.png",
+      "fileName": "menu/screenshots/mini-golf.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.mini-golf",
+      "url": "/asset-bundles/core/menu/logos/mini-golf.png",
+      "fileName": "menu/logos/mini-golf.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.micro-racer",
+      "url": "/asset-bundles/core/menu/screenshots/micro-racer.png",
+      "fileName": "menu/screenshots/micro-racer.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.micro-racer",
+      "url": "/asset-bundles/core/menu/logos/micro-racer.png",
+      "fileName": "menu/logos/micro-racer.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.police-chase",
+      "url": "/asset-bundles/core/menu/screenshots/police-chase.png",
+      "fileName": "menu/screenshots/police-chase.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.police-chase",
+      "url": "/asset-bundles/core/menu/logos/police-chase.png",
+      "fileName": "menu/logos/police-chase.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.outrun",
+      "url": "/asset-bundles/core/menu/screenshots/outrun.png",
+      "fileName": "menu/screenshots/outrun.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.outrun",
+      "url": "/asset-bundles/core/menu/logos/outrun.png",
+      "fileName": "menu/logos/outrun.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.kart-racer",
+      "url": "/asset-bundles/core/menu/screenshots/kart-racer.png",
+      "fileName": "menu/screenshots/kart-racer.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.kart-racer",
+      "url": "/asset-bundles/core/menu/logos/kart-racer.png",
+      "fileName": "menu/logos/kart-racer.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.astro-bomber",
+      "url": "/asset-bundles/core/menu/screenshots/astro-bomber.png",
+      "fileName": "menu/screenshots/astro-bomber.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.astro-bomber",
+      "url": "/asset-bundles/core/menu/logos/astro-bomber.png",
+      "fileName": "menu/logos/astro-bomber.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.pocket-defender",
+      "url": "/asset-bundles/core/menu/screenshots/pocket-defender.png",
+      "fileName": "menu/screenshots/pocket-defender.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.pocket-defender",
+      "url": "/asset-bundles/core/menu/logos/pocket-defender.png",
+      "fileName": "menu/logos/pocket-defender.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.swing-tennis",
+      "url": "/asset-bundles/core/menu/screenshots/swing-tennis.png",
+      "fileName": "menu/screenshots/swing-tennis.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.swing-tennis",
+      "url": "/asset-bundles/core/menu/logos/swing-tennis.png",
+      "fileName": "menu/logos/swing-tennis.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.pool",
+      "url": "/asset-bundles/core/menu/screenshots/pool.png",
+      "fileName": "menu/screenshots/pool.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.pool",
+      "url": "/asset-bundles/core/menu/logos/pool.png",
+      "fileName": "menu/logos/pool.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.diagnostic-particles",
+      "url": "/asset-bundles/core/menu/screenshots/diagnostic-particles.png",
+      "fileName": "menu/screenshots/diagnostic-particles.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.diagnostic-particles",
+      "url": "/asset-bundles/core/menu/logos/diagnostic-particles.png",
+      "fileName": "menu/logos/diagnostic-particles.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.diagnostic-colliders",
+      "url": "/asset-bundles/core/menu/screenshots/diagnostic-colliders.png",
+      "fileName": "menu/screenshots/diagnostic-colliders.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.diagnostic-colliders",
+      "url": "/asset-bundles/core/menu/logos/diagnostic-colliders.png",
+      "fileName": "menu/logos/diagnostic-colliders.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.diagnostic-text",
+      "url": "/asset-bundles/core/menu/screenshots/diagnostic-text.png",
+      "fileName": "menu/screenshots/diagnostic-text.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.diagnostic-text",
+      "url": "/asset-bundles/core/menu/logos/diagnostic-text.png",
+      "fileName": "menu/logos/diagnostic-text.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.diagnostic-text-effects",
+      "url": "/asset-bundles/core/menu/screenshots/diagnostic-text-effects.png",
+      "fileName": "menu/screenshots/diagnostic-text-effects.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.diagnostic-text-effects",
+      "url": "/asset-bundles/core/menu/logos/diagnostic-text-effects.png",
+      "fileName": "menu/logos/diagnostic-text-effects.png",
+      "required": true
+    },
+    {
+      "key": "menu.screenshot.diagnostic-tilemap",
+      "url": "/asset-bundles/core/menu/screenshots/diagnostic-tilemap.png",
+      "fileName": "menu/screenshots/diagnostic-tilemap.png",
+      "required": true
+    },
+    {
+      "key": "menu.logo.diagnostic-tilemap",
+      "url": "/asset-bundles/core/menu/logos/diagnostic-tilemap.png",
+      "fileName": "menu/logos/diagnostic-tilemap.png",
+      "required": true
+    }
+  ]
+}

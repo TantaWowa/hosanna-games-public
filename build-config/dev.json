@@ -1,0 +1,22 @@
+{
+  "env": "dev",
+  "textToSpeech": {
+    "showAudioGuidePopup": true
+  },
+  "device": {
+    "forcedDeviceQuality": "high"
+  },
+  "livePlaylist": {
+    "forceShortStreams": false
+  },
+  "remoteDebug": {
+    "host": "localhost",
+    "webAppServerPort": 59151,
+    "deviceAppServerPort": 59152
+  },
+  "tasks": {
+    "default": 1,
+    "analytics": 2,
+    "storeOnly": 1
+  }
+}

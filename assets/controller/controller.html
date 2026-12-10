@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+    <title>Hosanna Controller</title>
+    <link rel="stylesheet" href="/controller/controller.css">
+  </head>
+  <body>
+    <main class="controller controller-generic">
+      <section class="status">
+        <strong id="playerLabel">Pairing...</strong>
+        <span id="connectionLabel">Connecting</span>
+      </section>
+      <section class="outrun-hud themed-hud" hidden>
+        <div class="speedometer"><span>SPEED</span><strong data-hs2d-state="speed">--</strong><small>MPH</small></div>
+        <div class="outrun-readouts"><span>STAGE <b data-hs2d-state="stage">1/5</b></span><span>SCORE <b data-hs2d-state="score">0</b></span><span class="turbo" data-hs2d-state="turbo">N2O READY</span></div>
+      </section>
+      <section class="surface">
+        <div id="stick" class="stick" data-control="leftStick"><span></span></div>
+        <div class="buttons generic-actions">
+          <button data-button="y">Y</button>
+          <button data-button="x">X</button>
+          <button data-button="b">B</button>
+          <button data-button="a" class="primary">A</button>
+        </div>
+        <div class="outrun-actions themed-actions" hidden>
+          <div class="steering"><span>STEER</span><div><button data-button="left" aria-label="Steer left">◀</button><button data-button="right" aria-label="Steer right">▶</button></div></div>
+          <div class="pedals"><button data-button="down" class="brake">BRAKE</button><button data-button="up" class="gas primary"><span>▲</span><strong>GAS</strong></button></div>
+        </div>
+      </section>
+      <section class="motion-controls">
+        <button id="motionToggle" class="motion-toggle" hidden>Use motion</button>
+        <span id="motionStatus" hidden>Move the phone to calibrate</span>
+      </section>
+      <section class="system">
+        <button data-button="back">Back</button>
+        <button data-button="start">Start</button>
+      </section>
+    </main>
+    <script src="/controller/controller.js"></script>
+  </body>
+</html>

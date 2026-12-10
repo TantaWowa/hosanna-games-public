@@ -1,0 +1,103 @@
+{
+  "bundleId": "micro-racer",
+  "version": "3",
+  "appConfig": "/asset-bundles/micro-racer/app.config.json",
+  "assets": [
+    {
+      "key": "cars",
+      "url": "/asset-bundles/micro-racer/images/cars-15deg.png",
+      "fileName": "cars-15deg.png",
+      "required": false
+    },
+    {
+      "key": "track.tiles",
+      "url": "/asset-bundles/micro-racer/images/track-tiles.png",
+      "fileName": "track-tiles.png",
+      "required": false
+    },
+    {
+      "key": "pixel",
+      "url": "/asset-bundles/micro-racer/images/pixel.png",
+      "fileName": "pixel.png",
+      "required": false
+    },
+    {
+      "key": "micro-racer.music",
+      "url": "/asset-bundles/micro-racer/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    },
+    {
+      "key": "track.baked.r0c0",
+      "url": "/asset-bundles/micro-racer/images/track-baked-r0c0.png",
+      "fileName": "track-baked-r0c0.png",
+      "required": false
+    },
+    {
+      "key": "track.baked.r0c1",
+      "url": "/asset-bundles/micro-racer/images/track-baked-r0c1.png",
+      "fileName": "track-baked-r0c1.png",
+      "required": false
+    },
+    {
+      "key": "track.baked.r0c2",
+      "url": "/asset-bundles/micro-racer/images/track-baked-r0c2.png",
+      "fileName": "track-baked-r0c2.png",
+      "required": false
+    },
+    {
+      "key": "track.baked.r0c3",
+      "url": "/asset-bundles/micro-racer/images/track-baked-r0c3.png",
+      "fileName": "track-baked-r0c3.png",
+      "required": false
+    },
+    {
+      "key": "track.baked.r1c0",
+      "url": "/asset-bundles/micro-racer/images/track-baked-r1c0.png",
+      "fileName": "track-baked-r1c0.png",
+      "required": false
+    },
+    {
+      "key": "track.baked.r1c1",
+      "url": "/asset-bundles/micro-racer/images/track-baked-r1c1.png",
+      "fileName": "track-baked-r1c1.png",
+      "required": false
+    },
+    {
+      "key": "track.baked.r1c2",
+      "url": "/asset-bundles/micro-racer/images/track-baked-r1c2.png",
+      "fileName": "track-baked-r1c2.png",
+      "required": false
+    },
+    {
+      "key": "track.baked.r1c3",
+      "url": "/asset-bundles/micro-racer/images/track-baked-r1c3.png",
+      "fileName": "track-baked-r1c3.png",
+      "required": false
+    },
+    {
+      "key": "track.baked.r2c0",
+      "url": "/asset-bundles/micro-racer/images/track-baked-r2c0.png",
+      "fileName": "track-baked-r2c0.png",
+      "required": false
+    },
+    {
+      "key": "track.baked.r2c1",
+      "url": "/asset-bundles/micro-racer/images/track-baked-r2c1.png",
+      "fileName": "track-baked-r2c1.png",
+      "required": false
+    },
+    {
+      "key": "track.baked.r2c2",
+      "url": "/asset-bundles/micro-racer/images/track-baked-r2c2.png",
+      "fileName": "track-baked-r2c2.png",
+      "required": false
+    },
+    {
+      "key": "track.baked.r2c3",
+      "url": "/asset-bundles/micro-racer/images/track-baked-r2c3.png",
+      "fileName": "track-baked-r2c3.png",
+      "required": false
+    }
+  ]
+}

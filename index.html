@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hosanna Game Runtime</title>
+    <style>
+      html,
+      body,
+      #hsGameRoot {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        background: #050505;
+        overflow: hidden;
+      }
+
+      #hsGameRoot {
+        display: grid;
+        place-items: center;
+      }
+
+      #hsGameRoot canvas {
+        width: min(100vw, calc(100vh * 16 / 9));
+        height: min(100vh, calc(100vw * 9 / 16));
+        image-rendering: pixelated;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="hsGameRoot"></div>
+    <script type="module" src="/src/game.ts"></script>
+  </body>
+</html>

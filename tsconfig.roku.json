@@ -1,0 +1,111 @@
+{
+  "compilerOptions": {
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "target": "es2020",
+    "module": "CommonJS",
+    "noResolve": true,
+    "sourceMap": false,
+    "declaration": false,
+    "strict": true,
+    "noImplicitAny": false,
+    "strictNullChecks": false,
+    "experimentalDecorators": true,
+    "preserveConstEnums": true,
+    "downlevelIteration": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "rootDir": "src",
+    "lib": [
+      "es2017",
+      "es2019.array",
+      "es2019.string",
+      "dom"
+    ],
+    "types": [],
+    "typeRoots": [
+      "./src/types"
+    ],
+    "outDir": "dist",
+    "paths": {
+      "@hs-platform/PlatformAppInitializer": [
+        "./src/hosanna-ui/targets/roku/app/AppInitializer.roku.ts"
+      ],
+      "@hs-platform/PlatformTaskAppInitializer": [
+        "./src/hosanna-ui/targets/roku/app/TaskAppInitializer.roku.ts"
+      ],
+      "@hs-generated/*": [
+        "./src-generated/runtime/*"
+      ],
+      "@hs-generated-async/*": [
+        "./src-generated/async/*"
+      ],
+      "@hs-generated-reflection/*": [
+        "./src-generated/reflection/*"
+      ],
+      "@hs-src/*": [
+        "./src/*"
+      ]
+    }
+  },
+  "include": [
+    "./src/**/*.ts",
+    "./src/**/*.xml",
+    "./src/*.ts",
+    "./src/globals.d.ts",
+    "./src-generated/**/*.ts",
+    "./src/hosanna-bridge-targets/roku/**/*.ts"
+  ],
+  "exclude": [
+    "src-generated/node-library/**",
+    "node_modules",
+    "**/node_modules",
+    "node_modules/**/*",
+    "**/remote-debug-server/**/*",
+    "src/game.ts",
+    "src/hosanna-game/**",
+    "src/hosanna-game-examples/**",
+    "src/sample-platform/roku-game/**",
+    "**/*.test.ts",
+    "src/**/*.test.ts",
+    "**/*.spec.ts",
+    "src/**/*.spec.ts",
+    "src/**/web/*.*",
+    "**/tests",
+    "src/tests/**/*.ts",
+    "src/brs-tests/*/*.ts",
+    "**/web/*",
+    "**/web/*.*",
+    "**/web/**/*.*",
+    "**/web/**/*",
+    "**/hosanna-bridge-targets/web/**/*",
+    "**/play/*",
+    "**/play/*.*",
+    "**/play/**/*.*",
+    "**/play/**/*",
+    "**/common-native/*",
+    "**/common-native/*.*",
+    "**/common-native/**/*.*",
+    "**/common-native/**/*",
+    "**/vite*.*",
+    "**/vite*.d.ts",
+    "**/vite-plugins/**/*.*",
+    "**/index.ts",
+    "**/test-utils.ts",
+    "**/doc-runner*.*",
+    "./src-generated/types/*.ts",
+    "./src-generated/types/**/*.ts",
+    "src/__test__"
+  ],
+  "ts-node": {
+    "transpileOnly": true,
+    "compilerOptions": {
+      "lib": [
+        "es2017",
+        "es2019.array",
+        "es2019.string",
+        "dom"
+      ]
+    }
+  }
+}

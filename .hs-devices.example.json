@@ -1,0 +1,16 @@
+{
+  "devices": [
+    {
+      "name": "Primary Roku",
+      "type": "roku",
+      "ip": "192.0.2.50",
+      "password": "<ROKU_DEV_PASSWORD>",
+      "default": true
+    },
+    {
+      "name": "Secondary Roku",
+      "type": "roku",
+      "ip": "192.0.2.51"
+    }
+  ]
+}

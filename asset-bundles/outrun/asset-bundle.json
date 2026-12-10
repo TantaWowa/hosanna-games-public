@@ -1,0 +1,324 @@
+{
+  "bundleId": "outrun",
+  "appConfig": "/asset-bundles/outrun/app.config.json",
+  "assets": [
+    {
+      "key": "car.spritesheet",
+      "url": "/asset-bundles/outrun/images/outrun-car-sprites.png",
+      "fileName": "outrun-car-sprites.png",
+      "required": false
+    },
+    {
+      "key": "car.center",
+      "url": "/asset-bundles/outrun/images/outrun-car-center.png",
+      "fileName": "outrun-car-center.png",
+      "required": false
+    },
+    {
+      "key": "car.left",
+      "url": "/asset-bundles/outrun/images/outrun-car-left.png",
+      "fileName": "outrun-car-left.png",
+      "required": false
+    },
+    {
+      "key": "car.right",
+      "url": "/asset-bundles/outrun/images/outrun-car-right.png",
+      "fileName": "outrun-car-right.png",
+      "required": false
+    },
+    {
+      "key": "traffic.rear",
+      "url": "/asset-bundles/outrun/images/outrun-traffic-rear.png",
+      "fileName": "outrun-traffic-rear.png",
+      "required": false
+    },
+    {
+      "key": "parallax.sky",
+      "url": "/asset-bundles/outrun/images/outrun-parallax-sky.png",
+      "fileName": "outrun-parallax-sky.png",
+      "required": false
+    },
+    {
+      "key": "parallax.sun",
+      "url": "/asset-bundles/outrun/images/outrun-parallax-sun.png",
+      "fileName": "outrun-parallax-sun.png",
+      "required": false
+    },
+    {
+      "key": "parallax.clouds",
+      "url": "/asset-bundles/outrun/images/outrun-parallax-clouds.png",
+      "fileName": "outrun-parallax-clouds.png",
+      "required": false
+    },
+    {
+      "key": "parallax.mountains1",
+      "url": "/asset-bundles/outrun/images/outrun-parallax-mountains-1.png",
+      "fileName": "outrun-parallax-mountains-1.png",
+      "required": false
+    },
+    {
+      "key": "parallax.mountains2",
+      "url": "/asset-bundles/outrun/images/outrun-parallax-mountains-2.png",
+      "fileName": "outrun-parallax-mountains-2.png",
+      "required": false
+    },
+    {
+      "key": "parallax.mountains3",
+      "url": "/asset-bundles/outrun/images/outrun-parallax-mountains-3.png",
+      "fileName": "outrun-parallax-mountains-3.png",
+      "required": false
+    },
+    {
+      "key": "parallax.trees",
+      "url": "/asset-bundles/outrun/images/outrun-parallax-trees.png",
+      "fileName": "outrun-parallax-trees.png",
+      "required": false
+    },
+    {
+      "key": "crack.1",
+      "url": "/asset-bundles/outrun/images/outrun-crack-1.png",
+      "fileName": "outrun-crack-1.png",
+      "required": false
+    },
+    {
+      "key": "crack.2",
+      "url": "/asset-bundles/outrun/images/outrun-crack-2.png",
+      "fileName": "outrun-crack-2.png",
+      "required": false
+    },
+    {
+      "key": "crack.3",
+      "url": "/asset-bundles/outrun/images/outrun-crack-3.png",
+      "fileName": "outrun-crack-3.png",
+      "required": false
+    },
+    {
+      "key": "cockpit.interior",
+      "url": "/asset-bundles/outrun/images/outrun-cockpit-interior.png",
+      "fileName": "outrun-cockpit-interior.png",
+      "required": false
+    },
+    {
+      "key": "cockpit.wheel",
+      "url": "/asset-bundles/outrun/images/outrun-steering-wheel.png",
+      "fileName": "outrun-steering-wheel.png",
+      "required": false
+    },
+    {
+      "key": "background.horizon",
+      "url": "/asset-bundles/outrun/images/outrun-horizon.png",
+      "fileName": "outrun-horizon.png",
+      "required": false
+    },
+    {
+      "key": "sprites.scenery",
+      "url": "/asset-bundles/outrun/images/scenery-sprites.png",
+      "fileName": "scenery-sprites.png",
+      "required": false
+    },
+    {
+      "key": "outrun.music",
+      "url": "/asset-bundles/outrun/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    },
+    {
+      "key": "outrun.engine-low",
+      "url": "/asset-bundles/outrun/audio/engine-low.wav",
+      "fileName": "audio/engine-low.wav",
+      "required": false
+    },
+    {
+      "key": "outrun.engine-mid",
+      "url": "/asset-bundles/outrun/audio/engine-mid.wav",
+      "fileName": "audio/engine-mid.wav",
+      "required": false
+    },
+    {
+      "key": "outrun.engine-high",
+      "url": "/asset-bundles/outrun/audio/engine-high.wav",
+      "fileName": "audio/engine-high.wav",
+      "required": false
+    },
+    {
+      "key": "outrun.engine-turbo",
+      "url": "/asset-bundles/outrun/audio/engine-turbo.wav",
+      "fileName": "audio/engine-turbo.wav",
+      "required": false
+    },
+    {
+      "key": "outrun.bump",
+      "url": "/asset-bundles/outrun/audio/bump.wav",
+      "fileName": "audio/bump.wav",
+      "required": false
+    },
+    {
+      "key": "outrun.skid",
+      "url": "/asset-bundles/outrun/audio/skid.wav",
+      "fileName": "audio/skid.wav",
+      "required": false
+    },
+    {
+      "key": "outrun.crash",
+      "url": "/asset-bundles/outrun/audio/crash.wav",
+      "fileName": "audio/crash.wav",
+      "required": false
+    },
+    {
+      "key": "outrun.turbo",
+      "url": "/asset-bundles/outrun/audio/turbo.wav",
+      "fileName": "audio/turbo.wav",
+      "required": false
+    },
+    {
+      "key": "outrun.checkpoint",
+      "url": "/asset-bundles/outrun/audio/checkpoint.wav",
+      "fileName": "audio/checkpoint.wav",
+      "required": false
+    },
+    {
+      "key": "outrun.gameover",
+      "url": "/asset-bundles/outrun/audio/gameover.wav",
+      "fileName": "audio/gameover.wav",
+      "required": false
+    },
+    {
+      "key": "desert.sky",
+      "url": "/asset-bundles/outrun/images/desert_sky_1920x420.png",
+      "fileName": "images/desert_sky_1920x420.png",
+      "required": false
+    },
+    {
+      "key": "desert.mountains",
+      "url": "/asset-bundles/outrun/images/desert_mountains_1920x260.png",
+      "fileName": "images/desert_mountains_1920x260.png",
+      "required": false
+    },
+    {
+      "key": "desert.farSandBands",
+      "url": "/asset-bundles/outrun/images/desert_far_sand_bands_1920x260.png",
+      "fileName": "images/desert_far_sand_bands_1920x260.png",
+      "required": false
+    },
+    {
+      "key": "desert.roadStrips",
+      "url": "/asset-bundles/outrun/images/desert_road_strips.png",
+      "fileName": "images/desert_road_strips.png",
+      "required": false
+    },
+    {
+      "key": "roadSlices.type1.layer1",
+      "url": "/asset-bundles/outrun/images/road-slices/road-type1-layer-1.png",
+      "fileName": "images/road-slices/road-type1-layer-1.png",
+      "required": false
+    },
+    {
+      "key": "roadSlices.type1.layer2",
+      "url": "/asset-bundles/outrun/images/road-slices/road-type1-layer-2.png",
+      "fileName": "images/road-slices/road-type1-layer-2.png",
+      "required": false
+    },
+    {
+      "key": "roadSlices.type1.layer3",
+      "url": "/asset-bundles/outrun/images/road-slices/road-type1-layer-3.png",
+      "fileName": "images/road-slices/road-type1-layer-3.png",
+      "required": false
+    },
+    {
+      "key": "roadSlices.type1.layer4",
+      "url": "/asset-bundles/outrun/images/road-slices/road-type1-layer-4.png",
+      "fileName": "images/road-slices/road-type1-layer-4.png",
+      "required": false
+    },
+    {
+      "key": "roadSlices.type1.layer5",
+      "url": "/asset-bundles/outrun/images/road-slices/road-type1-layer-5.png",
+      "fileName": "images/road-slices/road-type1-layer-5.png",
+      "required": false
+    },
+    {
+      "key": "roadSlices.type1.layer6",
+      "url": "/asset-bundles/outrun/images/road-slices/road-type1-layer-6.png",
+      "fileName": "images/road-slices/road-type1-layer-6.png",
+      "required": false
+    },
+    {
+      "key": "roadSlices.type1.layer7",
+      "url": "/asset-bundles/outrun/images/road-slices/road-type1-layer-7.png",
+      "fileName": "images/road-slices/road-type1-layer-7.png",
+      "required": false
+    },
+    {
+      "key": "roadSlices.type2.layer1",
+      "url": "/asset-bundles/outrun/images/road-slices/road-type2-layer-1.png",
+      "fileName": "images/road-slices/road-type2-layer-1.png",
+      "required": false
+    },
+    {
+      "key": "roadSlices.type2.layer2",
+      "url": "/asset-bundles/outrun/images/road-slices/road-type2-layer-2.png",
+      "fileName": "images/road-slices/road-type2-layer-2.png",
+      "required": false
+    },
+    {
+      "key": "roadSlices.type2.layer3",
+      "url": "/asset-bundles/outrun/images/road-slices/road-type2-layer-3.png",
+      "fileName": "images/road-slices/road-type2-layer-3.png",
+      "required": false
+    },
+    {
+      "key": "roadSlices.type2.layer4",
+      "url": "/asset-bundles/outrun/images/road-slices/road-type2-layer-4.png",
+      "fileName": "images/road-slices/road-type2-layer-4.png",
+      "required": false
+    },
+    {
+      "key": "roadSlices.type2.layer5",
+      "url": "/asset-bundles/outrun/images/road-slices/road-type2-layer-5.png",
+      "fileName": "images/road-slices/road-type2-layer-5.png",
+      "required": false
+    },
+    {
+      "key": "roadSlices.type2.layer6",
+      "url": "/asset-bundles/outrun/images/road-slices/road-type2-layer-6.png",
+      "fileName": "images/road-slices/road-type2-layer-6.png",
+      "required": false
+    },
+    {
+      "key": "roadSlices.type2.layer7",
+      "url": "/asset-bundles/outrun/images/road-slices/road-type2-layer-7.png",
+      "fileName": "images/road-slices/road-type2-layer-7.png",
+      "required": false
+    },
+    {
+      "key": "desert.sandOverlayStrips",
+      "url": "/asset-bundles/outrun/images/desert_sand_overlay_strips.png",
+      "fileName": "images/desert_sand_overlay_strips.png",
+      "required": false
+    },
+    {
+      "key": "desert.scenerySprites",
+      "url": "/asset-bundles/outrun/images/desert_scenery_sprites.png",
+      "fileName": "images/desert_scenery_sprites.png",
+      "required": false
+    },
+    {
+      "key": "desert.playerRedSportsCar",
+      "url": "/asset-bundles/outrun/images/player_red_sports_car.png",
+      "fileName": "images/player_red_sports_car.png",
+      "required": false
+    },
+    {
+      "key": "desert.trafficCars",
+      "url": "/asset-bundles/outrun/images/traffic_cars.png",
+      "fileName": "images/traffic_cars.png",
+      "required": false
+    },
+    {
+      "key": "desert.assetsMetadata",
+      "url": "/asset-bundles/outrun/images/desert_assets.json",
+      "fileName": "images/desert_assets.json",
+      "required": false
+    }
+  ]
+}

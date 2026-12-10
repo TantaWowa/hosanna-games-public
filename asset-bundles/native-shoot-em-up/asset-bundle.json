@@ -1,0 +1,181 @@
+{
+  "bundleId": "native-shoot-em-up",
+  "version": "7",
+  "appConfig": "/asset-bundles/native-shoot-em-up/app.config.json",
+  "assets": [
+    {
+      "key": "native-shoot-em-up.levels.vertical-shooter",
+      "url": "/asset-bundles/native-shoot-em-up/levels/vertical-shooter.json",
+      "fileName": "levels/vertical-shooter.json",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.enemy-atlas",
+      "url": "/asset-bundles/native-shoot-em-up/images/enemy-atlas.png",
+      "fileName": "images/enemy-atlas.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.canyon-sky",
+      "url": "/asset-bundles/native-shoot-em-up/images/canyon-sky.png",
+      "fileName": "images/canyon-sky.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.canyon-parallax",
+      "url": "/asset-bundles/native-shoot-em-up/images/canyon-parallax.png",
+      "fileName": "images/canyon-parallax.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.canyon-tile-atlas",
+      "url": "/asset-bundles/native-shoot-em-up/images/canyon-tile-atlas.png",
+      "fileName": "images/canyon-tile-atlas.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.icon_fhd",
+      "url": "/asset-bundles/native-shoot-em-up/images/icon_fhd.png",
+      "fileName": "images/icon_fhd.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.icon_hd",
+      "url": "/asset-bundles/native-shoot-em-up/images/icon_hd.png",
+      "fileName": "images/icon_hd.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.pixel",
+      "url": "/asset-bundles/native-shoot-em-up/images/pixel.png",
+      "fileName": "images/pixel.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.ship",
+      "url": "/asset-bundles/native-shoot-em-up/images/ship.png",
+      "fileName": "images/ship.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.projectile",
+      "url": "/asset-bundles/native-shoot-em-up/images/projectile.png",
+      "fileName": "images/projectile.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.pickup-atlas",
+      "url": "/asset-bundles/native-shoot-em-up/images/pickup-atlas.png",
+      "fileName": "images/pickup-atlas.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.space-sky",
+      "url": "/asset-bundles/native-shoot-em-up/images/space-sky.png",
+      "fileName": "images/space-sky.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.space-parallax-far",
+      "url": "/asset-bundles/native-shoot-em-up/images/space-parallax-far.png",
+      "fileName": "images/space-parallax-far.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.space-parallax-near",
+      "url": "/asset-bundles/native-shoot-em-up/images/space-parallax-near.png",
+      "fileName": "images/space-parallax-near.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.space-moon",
+      "url": "/asset-bundles/native-shoot-em-up/images/space-moon.png",
+      "fileName": "images/space-moon.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.space-station",
+      "url": "/asset-bundles/native-shoot-em-up/images/space-station.png",
+      "fileName": "images/space-station.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.space-satellite",
+      "url": "/asset-bundles/native-shoot-em-up/images/space-satellite.png",
+      "fileName": "images/space-satellite.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.space-side-rocks-left",
+      "url": "/asset-bundles/native-shoot-em-up/images/space-side-rocks-left.png",
+      "fileName": "images/space-side-rocks-left.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.space-side-rocks-right",
+      "url": "/asset-bundles/native-shoot-em-up/images/space-side-rocks-right.png",
+      "fileName": "images/space-side-rocks-right.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.space-decor-atlas",
+      "url": "/asset-bundles/native-shoot-em-up/images/space-decor-atlas.png",
+      "fileName": "images/space-decor-atlas.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.splash_fhd",
+      "url": "/asset-bundles/native-shoot-em-up/images/splash_fhd.png",
+      "fileName": "images/splash_fhd.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.images.tile-atlas",
+      "url": "/asset-bundles/native-shoot-em-up/images/tile-atlas.png",
+      "fileName": "images/tile-atlas.png",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.levels.level-1",
+      "url": "/asset-bundles/native-shoot-em-up/levels/level-1.json",
+      "fileName": "levels/level-1.json",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.audio.explosion",
+      "url": "/asset-bundles/native-shoot-em-up/audio/explosion.wav",
+      "fileName": "audio/explosion.wav",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.audio.hyperspace",
+      "url": "/asset-bundles/native-shoot-em-up/audio/hyperspace.wav",
+      "fileName": "audio/hyperspace.wav",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.audio.hit",
+      "url": "/asset-bundles/native-shoot-em-up/audio/hit.wav",
+      "fileName": "audio/hit.wav",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.audio.music",
+      "url": "/asset-bundles/native-shoot-em-up/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.audio.shoot",
+      "url": "/asset-bundles/native-shoot-em-up/audio/shoot.wav",
+      "fileName": "audio/shoot.wav",
+      "required": false
+    },
+    {
+      "key": "native-shoot-em-up.fonts.Roboto-Medium",
+      "url": "/asset-bundles/native-shoot-em-up/fonts/Roboto-Medium.ttf",
+      "fileName": "fonts/Roboto-Medium.ttf",
+      "required": false
+    }
+  ]
+}

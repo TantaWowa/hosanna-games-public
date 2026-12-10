@@ -1,0 +1,12 @@
+{
+  "bundleId": "diagnostic-text-effects",
+  "appConfig": "/asset-bundles/diagnostic-text-effects/app.config.json",
+  "assets": [
+    {
+      "key": "diagnostic-text-effects.music",
+      "url": "/asset-bundles/diagnostic-text-effects/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    }
+  ]
+}

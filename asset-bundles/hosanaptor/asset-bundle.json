@@ -1,0 +1,832 @@
+{
+  "bundleId": "hosanaptor",
+  "version": "fonts-v2",
+  "appConfig": "/asset-bundles/hosanaptor/app.config.json",
+  "assets": [
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/fonts/Orbitron-Bold.ttf",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/fonts/Orbitron-Bold.ttf",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/fonts/Orbitron-Medium.ttf",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/fonts/Orbitron-Medium.ttf",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/fonts/Oxanium-Regular.ttf",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/fonts/Oxanium-Regular.ttf",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/fonts/Oxanium-Bold.ttf",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/fonts/Oxanium-Bold.ttf",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/fonts/Oxanium-SemiBold.ttf",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/fonts/Oxanium-SemiBold.ttf",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/background-1.jpg",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/background-1.jpg",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/background-10.jpg",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/background-10.jpg",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/background-2.jpg",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/background-2.jpg",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/background-3.jpg",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/background-3.jpg",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/background-4.jpg",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/background-4.jpg",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/background-5.jpg",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/background-5.jpg",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/background-6.jpg",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/background-6.jpg",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/background-7.jpg",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/background-7.jpg",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/background-8.jpg",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/background-8.jpg",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/background-9.jpg",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/background-9.jpg",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/bomb.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/bomb.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/boss-carrier.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/boss-carrier.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/boss-dreadnought.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/boss-dreadnought.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/boss-mothership-enraged.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/boss-mothership-enraged.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/boss-mothership.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/boss-mothership.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/boss-shot.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/boss-shot.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/boss-warstation.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/boss-warstation.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/enemy-elite-fighter.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/enemy-elite-fighter.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/enemy-fighter.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/enemy-fighter.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/enemy-gunship.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/enemy-gunship.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/enemy-kamikaze.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/enemy-kamikaze.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/enemy-mine.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/enemy-mine.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/enemy-orb.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/enemy-orb.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/enemy-scout.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/enemy-scout.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/enemy-shot-heavy.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/enemy-shot-heavy.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/enemy-shot.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/enemy-shot.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/enemy-splitter.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/enemy-splitter.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/explosion-1.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/explosion-1.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/explosion-2.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/explosion-2.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/explosion-3.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/explosion-3.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/explosion-4.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/explosion-4.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/explosion-5.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/explosion-5.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/ground-bunker.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/ground-bunker.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/ground-sam.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/ground-sam.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/ground-tank.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/ground-tank.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/ground-turret.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/ground-turret.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/left-bank.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/left-bank.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/menu-back.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/menu-back.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/menu-difficulty.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/menu-difficulty.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/menu-fx-volume.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/menu-fx-volume.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/menu-load.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/menu-load.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/menu-music-volume.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/menu-music-volume.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/menu-music.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/menu-music.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/menu-play.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/menu-play.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/menu-resume.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/menu-resume.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/menu-settings.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/menu-settings.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/menu-sfx.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/menu-sfx.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/missile.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/missile.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/pickup-coin.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/pickup-coin.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/pickup-laser.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/pickup-laser.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/pickup-power.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/pickup-power.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/pickup-repair.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/pickup-repair.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/player-engine-upgrade.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/player-engine-upgrade.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/player-full-upgrade.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/player-full-upgrade.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/player-heavy-armor.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/player-heavy-armor.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/player-laser-array.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/player-laser-array.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/player-shield-turrets.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/player-shield-turrets.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/player-shield.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/player-shield.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/player-shot.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/player-shot.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/player-turrets.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/player-turrets.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/player.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/player.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/right-bank.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/right-bank.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/shield-fx.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/shield-fx.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/shop-coin-magnet.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/shop-coin-magnet.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/shop-energy-shield.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/shop-energy-shield.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/shop-engines.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/shop-engines.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/shop-fire-rate.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/shop-fire-rate.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/shop-hull-plating.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/shop-hull-plating.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/shop-laser-beam.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/shop-laser-beam.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/shop-launch.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/shop-launch.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/shop-nuke-bay.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/shop-nuke-bay.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/shop-phoenix-core.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/shop-phoenix-core.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/shop-piercing-rounds.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/shop-piercing-rounds.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/shop-rocket-pods.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/shop-rocket-pods.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/shop-weapon-array.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/shop-weapon-array.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/shop-wingman-drone.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/shop-wingman-drone.png",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/sprites/wingman-drone.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/sprites/wingman-drone.png",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.blasterFire",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_fire_blaster.wav",
+      "fileName": "audio/sfx/sfx_fire_blaster.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.spreadFire",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_fire_spread.wav",
+      "fileName": "audio/sfx/sfx_fire_spread.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.missileLaunch",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_missile_launch.wav",
+      "fileName": "audio/sfx/sfx_missile_launch.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.missileImpact",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_missile_impact.wav",
+      "fileName": "audio/sfx/sfx_missile_impact.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.laserStart",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_laser_start.wav",
+      "fileName": "audio/sfx/sfx_laser_start.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.laserLoop",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_laser_loop.wav",
+      "fileName": "audio/sfx/sfx_laser_loop.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.enemyHit",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_enemy_hit.wav",
+      "fileName": "audio/sfx/sfx_enemy_hit.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.enemyExplode",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_enemy_explode.wav",
+      "fileName": "audio/sfx/sfx_enemy_explode.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.bossHit",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_boss_hit.wav",
+      "fileName": "audio/sfx/sfx_boss_hit.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.bossExplode",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_boss_explode.wav",
+      "fileName": "audio/sfx/sfx_boss_explode.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.bossAlarm",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_boss_alarm.wav",
+      "fileName": "audio/sfx/sfx_boss_alarm.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.bossPhase",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_boss_phase.wav",
+      "fileName": "audio/sfx/sfx_boss_phase.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.nukeBlast",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_nuke_blast.wav",
+      "fileName": "audio/sfx/sfx_nuke_blast.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.shieldAbsorb",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_shield_absorb.wav",
+      "fileName": "audio/sfx/sfx_shield_absorb.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.playerHit",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_player_hit.wav",
+      "fileName": "audio/sfx/sfx_player_hit.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.playerDeath",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_player_death.wav",
+      "fileName": "audio/sfx/sfx_player_death.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.lowHealth",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_low_health.wav",
+      "fileName": "audio/sfx/sfx_low_health.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.coinPickup",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_coin.wav",
+      "fileName": "audio/sfx/sfx_coin.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.powerPickup",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_pickup_power.wav",
+      "fileName": "audio/sfx/sfx_pickup_power.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.repairPickup",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_pickup_repair.wav",
+      "fileName": "audio/sfx/sfx_pickup_repair.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.nukePickup",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_pickup_nuke.wav",
+      "fileName": "audio/sfx/sfx_pickup_nuke.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.laserPickup",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_pickup_laser.wav",
+      "fileName": "audio/sfx/sfx_pickup_laser.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.powerupExpire",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_powerup_expire.wav",
+      "fileName": "audio/sfx/sfx_powerup_expire.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.comboUp",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_combo_up.wav",
+      "fileName": "audio/sfx/sfx_combo_up.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.menuMove",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_menu_move.wav",
+      "fileName": "audio/sfx/sfx_menu_move.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.menuConfirm",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_menu_confirm.wav",
+      "fileName": "audio/sfx/sfx_menu_confirm.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.menuBack",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_menu_back.wav",
+      "fileName": "audio/sfx/sfx_menu_back.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.shopBuy",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_shop_buy.wav",
+      "fileName": "audio/sfx/sfx_shop_buy.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.shopDenied",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_shop_denied.wav",
+      "fileName": "audio/sfx/sfx_shop_denied.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.levelStart",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_level_start.wav",
+      "fileName": "audio/sfx/sfx_level_start.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.levelClear",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_level_clear.wav",
+      "fileName": "audio/sfx/sfx_level_clear.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.gameWin",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_game_win.wav",
+      "fileName": "audio/sfx/sfx_game_win.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.sfx.resultsSting",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/sfx/sfx_results_sting.wav",
+      "fileName": "audio/sfx/sfx_results_sting.wav",
+      "required": false
+    },
+    {
+      "key": "hosanaptor.music.menu",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/music/mus_menu_orbit_loop.mp3",
+      "required": false,
+      "fileName": "audio/music/mus_menu_orbit_loop.mp3"
+    },
+    {
+      "key": "hosanaptor.music.shop",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/music/mus_shop_hangar_upgrade_loop.mp3",
+      "required": false,
+      "fileName": "audio/music/mus_shop_hangar_upgrade_loop.mp3"
+    },
+    {
+      "key": "hosanaptor.music.level1",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/music/levels/level-01-adventure.m4a",
+      "required": false,
+      "fileName": "audio/music/levels/level-01-adventure.m4a"
+    },
+    {
+      "key": "hosanaptor.music.level2",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/music/levels/level-02-suspense.m4a",
+      "required": false,
+      "fileName": "audio/music/levels/level-02-suspense.m4a"
+    },
+    {
+      "key": "hosanaptor.music.level3",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/music/levels/level-03-heavy-metal.m4a",
+      "required": false,
+      "fileName": "audio/music/levels/level-03-heavy-metal.m4a"
+    },
+    {
+      "key": "hosanaptor.music.level4",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/music/levels/level-04-adrenaline.m4a",
+      "required": false,
+      "fileName": "audio/music/levels/level-04-adrenaline.m4a"
+    },
+    {
+      "key": "hosanaptor.music.level5",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/music/levels/level-05-alien-core.m4a",
+      "required": false,
+      "fileName": "audio/music/levels/level-05-alien-core.m4a"
+    },
+    {
+      "key": "hosanaptor.music.level6",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/music/levels/level-06-industrial-siege.m4a",
+      "required": false,
+      "fileName": "audio/music/levels/level-06-industrial-siege.m4a"
+    },
+    {
+      "key": "hosanaptor.music.level7",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/music/levels/level-07-dark-space.m4a",
+      "required": false,
+      "fileName": "audio/music/levels/level-07-dark-space.m4a"
+    },
+    {
+      "key": "hosanaptor.music.level8",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/music/levels/level-08-alien-escalation.m4a",
+      "required": false,
+      "fileName": "audio/music/levels/level-08-alien-escalation.m4a"
+    },
+    {
+      "key": "hosanaptor.music.level9",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/music/levels/level-09-battlefront.m4a",
+      "required": false,
+      "fileName": "audio/music/levels/level-09-battlefront.m4a"
+    },
+    {
+      "key": "hosanaptor.music.boss",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/audio/music/levels/level-10-final-boss.m4a",
+      "required": false,
+      "fileName": "audio/music/levels/level-10-final-boss.m4a"
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/backdrops/nebula-blue-a.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/backdrops/nebula-blue-a.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/backdrops/nebula-blue-b.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/backdrops/nebula-blue-b.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/backdrops/nebula-ember-a.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/backdrops/nebula-ember-a.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/backdrops/nebula-ember-b.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/backdrops/nebula-ember-b.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/backdrops/nebula-teal-a.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/backdrops/nebula-teal-a.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/backdrops/nebula-teal-b.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/backdrops/nebula-teal-b.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/backdrops/nebula-violet-a.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/backdrops/nebula-violet-a.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/backdrops/nebula-violet-b.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/backdrops/nebula-violet-b.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/backdrops/seam-wisp-blue.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/backdrops/seam-wisp-blue.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/backdrops/seam-wisp-ember.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/backdrops/seam-wisp-ember.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/backdrops/seam-wisp-teal.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/backdrops/seam-wisp-teal.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/backdrops/seam-wisp-violet.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/backdrops/seam-wisp-violet.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-debris-sheet.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/fx/fx-debris-sheet.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-flame-1.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/fx/fx-flame-1.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-flame-2.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/fx/fx-flame-2.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-flame-v2-1.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v2/images/runtime/fx/fx-flame-v2-1.png?v=1",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-flame-v2-2.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v2/images/runtime/fx/fx-flame-v2-2.png?v=1",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-flame-v2-3.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v2/images/runtime/fx/fx-flame-v2-3.png?v=1",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-flame-v2-4.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v2/images/runtime/fx/fx-flame-v2-4.png?v=1",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-hit-spark.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/fx/fx-hit-spark.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-hulk-1.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/fx/fx-hulk-1.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-hulk-2.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/fx/fx-hulk-2.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-hulk-3.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/fx/fx-hulk-3.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-hulk-4.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/fx/fx-hulk-4.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-hulk-5.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/fx/fx-hulk-5.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-rock-1.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/fx/fx-rock-1.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-rock-2.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/fx/fx-rock-2.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-telegraph-glow.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/fx/fx-telegraph-glow.png?v=8",
+      "required": false
+    },
+    {
+      "key": "pkg:/asset-bundles/hosanaptor/images/runtime/fx/fx-vignette.png",
+      "url": "https://hosanna-game-assets.vercel.app/games/hosanaptor/v1/images/runtime/fx/fx-vignette.png?v=8",
+      "required": false
+    }
+  ]
+}

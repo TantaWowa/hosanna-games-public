@@ -1,0 +1,14 @@
+{
+  "env": "debug",
+  "remoteDebug": {
+    "isEnabled": true,
+    "isStartServerByDefault": true,
+    "appName": "hosanna-games-public",
+    "host": "localhost",
+    "webAppServerPort": 59151,
+    "deviceAppServerPort": 59152
+  },
+  "mcp": {
+    "isEnabled": true
+  }
+}

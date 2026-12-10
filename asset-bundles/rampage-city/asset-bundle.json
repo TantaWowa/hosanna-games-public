@@ -1,0 +1,36 @@
+{
+  "bundleId": "rampage-city",
+  "appConfig": "/asset-bundles/rampage-city/app.config.json",
+  "assets": [
+    {
+      "key": "parallax.skylineFar",
+      "url": "/asset-bundles/rampage-city/images/parallax-skyline-far.png",
+      "fileName": "parallax-skyline-far.png",
+      "required": false
+    },
+    {
+      "key": "parallax.skylineNear",
+      "url": "/asset-bundles/rampage-city/images/parallax-skyline-near.png",
+      "fileName": "parallax-skyline-near.png",
+      "required": false
+    },
+    {
+      "key": "sprites.city",
+      "url": "/asset-bundles/rampage-city/images/rampage-city-sprites.png",
+      "fileName": "rampage-city-sprites.png",
+      "required": false
+    },
+    {
+      "key": "sprites.monster",
+      "url": "/asset-bundles/rampage-city/images/rampage-city-monster.png",
+      "fileName": "rampage-city-monster.png",
+      "required": false
+    },
+    {
+      "key": "rampage-city.music",
+      "url": "/asset-bundles/rampage-city/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    }
+  ]
+}

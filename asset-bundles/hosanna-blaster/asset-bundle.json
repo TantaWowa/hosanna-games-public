@@ -1,0 +1,48 @@
+{
+  "bundleId": "hosanna-blaster",
+  "appConfig": "/asset-bundles/hosanna-blaster/app.config.json",
+  "assets": [
+    {
+      "key": "player.spritesheet",
+      "url": "/asset-bundles/hosanna-blaster/images/player-spritesheet.png",
+      "fileName": "player-spritesheet.png",
+      "required": false
+    },
+    {
+      "key": "hosanna-blaster.bomb",
+      "url": "/asset-bundles/hosanna-blaster/audio/bomb.wav",
+      "fileName": "bomb.wav",
+      "required": false
+    },
+    {
+      "key": "hosanna-blaster.blast",
+      "url": "/asset-bundles/hosanna-blaster/audio/blast.wav",
+      "fileName": "blast.wav",
+      "required": false
+    },
+    {
+      "key": "hosanna-blaster.powerup",
+      "url": "/asset-bundles/hosanna-blaster/audio/powerup.wav",
+      "fileName": "powerup.wav",
+      "required": false
+    },
+    {
+      "key": "hosanna-blaster.defeat",
+      "url": "/asset-bundles/hosanna-blaster/audio/defeat.wav",
+      "fileName": "defeat.wav",
+      "required": false
+    },
+    {
+      "key": "hosanna-blaster.win",
+      "url": "/asset-bundles/hosanna-blaster/audio/win.wav",
+      "fileName": "win.wav",
+      "required": false
+    },
+    {
+      "key": "hosanna-blaster.music",
+      "url": "/asset-bundles/hosanna-blaster/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    }
+  ]
+}

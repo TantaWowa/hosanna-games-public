@@ -1,0 +1,25 @@
+{
+  "bundleId": "pool",
+  "version": "2",
+  "appConfig": "/asset-bundles/pool/app.config.json",
+  "assets": [
+    {
+      "key": "pool.table",
+      "url": "/asset-bundles/pool/images/table.png",
+      "fileName": "images/table.png",
+      "required": true
+    },
+    {
+      "key": "pool.balls",
+      "url": "/asset-bundles/pool/images/balls.png",
+      "fileName": "images/balls.png",
+      "required": true
+    },
+    {
+      "key": "pool.music",
+      "url": "/asset-bundles/pool/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    }
+  ]
+}

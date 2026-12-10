@@ -1,0 +1,21 @@
+{
+  "$schema": "../hosanna-style-schema.json",
+  "rows": {},
+  "translations": {
+    "en": {}
+  },
+  "cells": {},
+  "theme": {
+    "colors": {},
+    "fonts": {
+      "hosanaptor.title": "pkg:/asset-bundles/hosanaptor/fonts/Orbitron-Bold.ttf,64",
+      "hosanaptor.hud": "pkg:/asset-bundles/hosanaptor/fonts/Orbitron-Medium.ttf,34",
+      "hosanaptor.small": "pkg:/asset-bundles/hosanaptor/fonts/Orbitron-Medium.ttf,22"
+    }
+  },
+  "controls": {},
+  "game.example.hosanaptor": {
+    "assetBundleId": "hosanaptor",
+    "title": "Hosanaptor"
+  }
+}

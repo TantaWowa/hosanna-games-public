@@ -1,0 +1,157 @@
+{
+  "bundleId": "police-chase",
+  "version": "3",
+  "appConfig": "/asset-bundles/police-chase/app.config.json",
+  "assets": [
+    {
+      "key": "cars",
+      "url": "/asset-bundles/police-chase/images/cars-15deg.png",
+      "fileName": "cars-15deg.png",
+      "required": false
+    },
+    {
+      "key": "city.tiles",
+      "url": "/asset-bundles/police-chase/images/city-tiles-v1.png",
+      "fileName": "city-tiles-v1.png",
+      "required": false
+    },
+    {
+      "key": "sprites.pickups",
+      "url": "/asset-bundles/police-chase/images/pickups-v1.png",
+      "fileName": "pickups-v1.png",
+      "required": false
+    },
+    {
+      "key": "sprites.helicopter",
+      "url": "/asset-bundles/police-chase/images/helicopter-15deg.png",
+      "fileName": "helicopter-15deg.png",
+      "required": false
+    },
+    {
+      "key": "pixel",
+      "url": "/asset-bundles/police-chase/images/pixel.png",
+      "fileName": "pixel.png",
+      "required": false
+    },
+    {
+      "key": "police-chase.music",
+      "url": "/asset-bundles/police-chase/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    },
+    {
+      "key": "police-chase.gun",
+      "url": "/asset-bundles/police-chase/audio/gun.wav",
+      "fileName": "audio/gun.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.missile",
+      "url": "/asset-bundles/police-chase/audio/missile.wav",
+      "fileName": "audio/missile.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.hit",
+      "url": "/asset-bundles/police-chase/audio/hit.wav",
+      "fileName": "audio/hit.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.wreck",
+      "url": "/asset-bundles/police-chase/audio/wreck.wav",
+      "fileName": "audio/wreck.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.wrecked",
+      "url": "/asset-bundles/police-chase/audio/wrecked.wav",
+      "fileName": "audio/wrecked.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.bump",
+      "url": "/asset-bundles/police-chase/audio/bump.wav",
+      "fileName": "audio/bump.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.crash",
+      "url": "/asset-bundles/police-chase/audio/crash.wav",
+      "fileName": "audio/crash.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.pickup",
+      "url": "/asset-bundles/police-chase/audio/pickup.wav",
+      "fileName": "audio/pickup.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.oil",
+      "url": "/asset-bundles/police-chase/audio/oil.wav",
+      "fileName": "audio/oil.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.smoke",
+      "url": "/asset-bundles/police-chase/audio/smoke.wav",
+      "fileName": "audio/smoke.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.skid",
+      "url": "/asset-bundles/police-chase/audio/skid.wav",
+      "fileName": "audio/skid.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.jump",
+      "url": "/asset-bundles/police-chase/audio/jump.wav",
+      "fileName": "audio/jump.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.heat",
+      "url": "/asset-bundles/police-chase/audio/heat.wav",
+      "fileName": "audio/heat.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.escape",
+      "url": "/asset-bundles/police-chase/audio/escape.wav",
+      "fileName": "audio/escape.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.siren",
+      "url": "/asset-bundles/police-chase/audio/siren.wav",
+      "fileName": "audio/siren.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.objective",
+      "url": "/asset-bundles/police-chase/audio/objective.wav",
+      "fileName": "audio/objective.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.busted",
+      "url": "/asset-bundles/police-chase/audio/busted.wav",
+      "fileName": "audio/busted.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.shift",
+      "url": "/asset-bundles/police-chase/audio/shift.wav",
+      "fileName": "audio/shift.wav",
+      "required": false
+    },
+    {
+      "key": "police-chase.garage",
+      "url": "/asset-bundles/police-chase/audio/garage.wav",
+      "fileName": "audio/garage.wav",
+      "required": false
+    }
+  ]
+}

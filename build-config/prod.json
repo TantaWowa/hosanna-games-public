@@ -1,0 +1,10 @@
+{
+  "env": "prod",
+  "remoteDebug": {
+    "isEnabled": false,
+    "isStartServerByDefault": false
+  },
+  "mcp": {
+    "isEnabled": false
+  }
+}

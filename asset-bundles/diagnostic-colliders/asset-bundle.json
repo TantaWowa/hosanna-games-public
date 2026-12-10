@@ -1,0 +1,12 @@
+{
+  "bundleId": "diagnostic-colliders",
+  "appConfig": "/asset-bundles/diagnostic-colliders/app.config.json",
+  "assets": [
+    {
+      "key": "diagnostic-colliders.music",
+      "url": "/asset-bundles/diagnostic-colliders/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    }
+  ]
+}

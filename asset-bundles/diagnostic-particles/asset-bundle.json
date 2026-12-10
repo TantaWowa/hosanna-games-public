@@ -1,0 +1,12 @@
+{
+  "bundleId": "diagnostic-particles",
+  "appConfig": "/asset-bundles/diagnostic-particles/app.config.json",
+  "assets": [
+    {
+      "key": "diagnostic-particles.music",
+      "url": "/asset-bundles/diagnostic-particles/audio/music.mp3",
+      "fileName": "audio/music.mp3",
+      "required": false
+    }
+  ]
+}

@@ -2,30 +2,21 @@
 
 Roku game examples built with [Hosanna UI and Hs2d](https://github.com/TantaWowa/hosanna-ui), including playable games, scenes, input, animation, and rendering examples.
 
-Run and edit the games in the browser without the Hosanna compiler or a compiler license. Building the supplied Roku application requires the separately licensed Hosanna compiler, which remains proprietary and closed source.
+The browser simulator runs without invoking the compiler. For Roku builds, npm installs the proprietary Hosanna compiler under its bundled binary license. No license key is required.
 
 ## Browser quick start
 
-Use Node.js **24.17.0**, npm, and Git. Clone the framework and games as sibling directories:
+Use Node.js **24.17.0**, npm and Git. A fresh checkout uses the published SDK and compiler pinned in [package.json](package.json).
 
 ```sh
-mkdir hosanna-workspace
-cd hosanna-workspace
-git clone https://github.com/TantaWowa/hosanna-ui.git hosanna-ui
 git clone https://github.com/TantaWowa/hosanna-games-public.git games-samples
-
-cd hosanna-ui
-nvm use
+cd games-samples
 npm ci
-npm run generate
-
-cd ../games-samples
-npm ci
-npm run sdk:use-local
+npx hst sdk:install
 npm run dev
 ```
 
-If you do not use nvm, select Node.js 24.17.0 with your preferred version manager. If the repositories are already cloned, start with the commands inside `hosanna-ui/`.
+If your checkout used the previous Git SDK installer, run `npx hst sdk:migrate --replace-existing` once after `npm ci` to migrate the old framework link. Preserve any local SDK edits before migration.
 
 Open **http://localhost:5180**. The development command starts code generation, Vite, and the configured debugger services. Use the arrow keys for menu navigation, Enter for OK, and Backspace for Back. Individual games provide their gameplay controls.
 
@@ -33,36 +24,31 @@ The browser simulator is for development. Verify game speed, remote/controller i
 
 ## One shared framework checkout
 
-`npm run sdk:use-local` uses HST shared-source mode to create `games-samples/hosanna-ui -> ../hosanna-ui` and maintain the framework links under `src/`, including `hosanna-game`. Run it in each new application checkout. Inspect the selection with:
+You can share a sibling [Hosanna UI checkout](https://github.com/TantaWowa/hosanna-ui) with the [UI samples](https://github.com/TantaWowa/hosanna-samples). Start in the games directory after installing its dependencies.
 
 ```sh
-npx hst config source show
+git clone https://github.com/TantaWowa/hosanna-ui.git ../hosanna-ui
+(cd ../hosanna-ui && npm ci && npm run generate)
+npm run sdk:use-local
+realpath hosanna-ui
 ```
 
-The [UI samples](https://github.com/TantaWowa/hosanna-samples) can use that same framework:
-
-```text
-hosanna-workspace/
-  hosanna-ui/
-  samples/hosanna-ui -> ../hosanna-ui
-  games-samples/hosanna-ui -> ../hosanna-ui
-```
-
-Framework edits are shared by both applications. The source selection, generated files, and installed dependencies remain local development state.
+The local command links the sibling through npm and runs `hst sdk:install` to maintain the links under `src/`, including `hosanna-game`. It leaves the manifest and lockfile unchanged. Run `npm ci` and `npx hst sdk:install` to restore the published SDK.
 
 ## Build for Roku
 
-The supplied Roku build uses the Hosanna compiler (`hsc`) to compile TypeScript into BrightScript. Compiler access is licensed separately from this sample code.
-
-This checkout uses the compiler selected by [hosanna.json](hosanna.json) and the version of Hosanna Tools in its lockfile. Configure that toolchain before running a production Roku build.
+Keep optional dependencies enabled during installation so npm installs the native compiler for macOS or glibc-based Linux on ARM64 or x64. Check the installed version and build the game with the selected SDK.
 
 ```sh
+npx hst compiler:status
+npm run generate
+npm run roku:game:build
 npm run roku:game:build:prod
 ```
 
 The generated package tree is `out/roku-game/pkg/`.
 
-For device development, configure your Roku address and developer password locally, then use `npm run roku:game:run:dev`. Keep license keys and device credentials out of commits. See the [Roku build guide](https://tantawowa.github.io/hosanna-ui/docs/environment-setup-building-for-roku) for the device workflow.
+For device development, configure your Roku address and developer password locally, then use `npm run roku:game:run:dev`. Keep device credentials out of commits. See the [Roku build guide](https://tantawowa.github.io/hosanna-ui/docs/environment-setup-building-for-roku) for the device workflow.
 
 ## Checks and source
 
@@ -72,7 +58,7 @@ npm test
 npm run build
 ```
 
-`npm run build` creates the browser build in `dist/`; it does not invoke `hsc`. Games live in `src/hosanna-game-examples/`, assets in `asset-bundles/`, and the Roku host in `src/sample-platform/roku-game/`. Shared game runtime code lives in the sibling framework's `src/hosanna-game/`.
+`npm run build` creates the browser build in `dist/`; it does not invoke `hsc`. Games live in `src/hosanna-game-examples/`, assets in `asset-bundles/`, and the Roku host in `src/sample-platform/roku-game/`. Shared game runtime code lives in the selected SDK’s `src/hosanna-game/`.
 
 - [Framework source](https://github.com/TantaWowa/hosanna-ui)
 - [UI samples](https://github.com/TantaWowa/hosanna-samples)

@@ -32,6 +32,7 @@ export default defineConfig({
     ],
   },
   resolve: {
+    preserveSymlinks: true,
     alias: {
       '@hs-platform/PlatformAppInitializer': resolve(__dirname, './src/hosanna-ui/targets/web/app/AppInitializer.web.ts'),
       '@hs-platform/PlatformTaskAppInitializer': resolve(__dirname, './src/hosanna-ui/targets/web/app/TaskAppInitializer.web.ts'),

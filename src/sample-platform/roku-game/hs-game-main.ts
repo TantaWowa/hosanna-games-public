@@ -5,7 +5,7 @@ import { RokuGameInputAdapter } from '@hs-src/hosanna-game/input/RokuGameInputAd
 import { Hs2dControlInputManager, PairedControlsInputAdapter } from '@hs-src/hosanna-game/control';
 import { RokuHostedControlServer } from '@hs-src/hosanna-game/control/roku/RokuHostedControlServer';
 import { GameRuntime } from '@hs-src/hosanna-game/runtime/GameRuntime';
-import type { GameCompositor, GameScreen } from '@hs-src/hosanna-game/core/types';
+import type { GameCompositor, GameDrawableSource, GameScreen } from '@hs-src/hosanna-game/core/types';
 import { GameInput } from '@hs-src/hosanna-game/core/GameInput';
 import { HsPromise } from '@hs-src/hosanna-bridge-core/Promises';
 import { ExampleGamesController } from '@hs-src/hosanna-game-examples/ExampleGamesController';
@@ -18,7 +18,73 @@ import { GameJsonAppConfig } from '@hs-src/hosanna-game/ui/GameJsonAppConfig';
 import { RokuSystemService } from '@hs-src/hosanna-bridge-targets/common/lib/RokuSystemService';
 import type { ISGICompositor, ISGRODeviceInfo, ISGROMessagePort, ISGROScreen, ISGROTimespan } from '@hs-src/hosanna-bridge-core/brs-api';
 
-declare function WebSocketClient(): any;
+interface GameDebugSocket {
+  STATE: { OPEN: number };
+  set_message_port(port: ISGROMessagePort): void;
+  set_protocols(protocols: string[]): void;
+  set_headers(headers: string[]): void;
+  set_log_level(level: string): void;
+  get_ready_state(): number;
+  open(url: string): void;
+  send(message: string): number;
+  run(): void;
+}
+
+interface GameDebugBridge {
+  client: GameDebugSocket;
+  runtime: GameRuntime;
+  exampleGames: ExampleGamesController;
+  screenSize: { width: number; height: number };
+  inputManager: GameInputAdapterManager;
+  controlManager: Hs2dControlInputManager;
+  debugPort: number;
+  readyState: number;
+  stateOpen: number;
+  isConnectedAnnounced: boolean;
+  pollSkipCount?: number;
+  connectedPumpDue?: boolean;
+  lastMessage: string;
+  lastError: string;
+}
+
+interface GameDebugPayload {
+  key?: string;
+  pressed?: boolean;
+  playerIndex?: number;
+  control?: string;
+  phase?: string;
+  x?: number;
+  y?: number;
+}
+
+interface GameDebugCommand {
+  command: string;
+  id?: string;
+  message?: string | GameDebugPayload;
+}
+
+type GameDebugEvent = GameDebugCommand | { message: string; command?: undefined };
+
+type GamePortMessage = { id?: string } | undefined;
+
+type GameDebugPortMessage =
+  | { id: 'ready_state'; data: number }
+  | { id: 'on_open' | 'on_close' }
+  | { id: 'on_message' | 'on_error'; data: GameDebugEvent };
+
+interface GameDebugConfig {
+  isEnabled?: boolean;
+  host?: string;
+  deviceAppServerPort?: number;
+  webAppServerPort?: number;
+}
+
+interface GameBuildConfig {
+  remoteDebug?: GameDebugConfig;
+  game?: { assetBaseUrl?: string };
+}
+
+declare function WebSocketClient(): GameDebugSocket | undefined;
 declare function Type(value: any): string;
 declare function wait(timeoutMs: number, port: ISGROMessagePort): any;
 
@@ -162,7 +228,7 @@ function hs_game_connect_remote_debug(
   port: ISGROMessagePort,
   inputManager: GameInputAdapterManager,
   controlManager: Hs2dControlInputManager
-): any {
+): GameDebugBridge | undefined {
   const config = hs_game_remote_debug_config();
   if (!config || !config.isEnabled) {
     return undefined;
@@ -201,17 +267,17 @@ function hs_game_connect_remote_debug(
   };
 }
 
-function hs_game_poll_remote_debug(bridge: any, message: any): void {
+function hs_game_poll_remote_debug(bridge: GameDebugBridge | undefined, message: GamePortMessage): void {
   if (!bridge || !bridge.client) {
     return;
   }
-  const readyState = bridge.readyState as number;
-  const stateOpen = bridge.stateOpen as number;
+  const readyState = bridge.readyState;
+  const stateOpen = bridge.stateOpen;
   // While disconnected, the websocket's run() retries the connection — a network
   // syscall costing >1ms EVERY frame (measured ~1.4ms/frame at 60fps budget).
   // Throttle reconnect attempts to ~2/second.
   if (readyState !== stateOpen) {
-    bridge.pollSkipCount = ((bridge.pollSkipCount as number | undefined) ?? 0) + 1;
+    bridge.pollSkipCount = (bridge.pollSkipCount ?? 0) + 1;
     if (bridge.pollSkipCount < 30 && !hs_game_is_remote_debug_port_message(message)) {
       return;
     }
@@ -226,7 +292,7 @@ function hs_game_poll_remote_debug(bridge: any, message: any): void {
     // port message (below) still pumps immediately, so inbound/outbound
     // debugger traffic is never delayed by this throttle. A boolean toggle
     // (not `n & 1`) avoids the Roku bitwise-polyfill cost on this per-frame path.
-    bridge.connectedPumpDue = !(bridge.connectedPumpDue as boolean | undefined);
+    bridge.connectedPumpDue = !bridge.connectedPumpDue;
     if (!bridge.connectedPumpDue) {
       return;
     }
@@ -238,7 +304,7 @@ function hs_game_poll_remote_debug(bridge: any, message: any): void {
   }
 }
 
-function hs_game_handle_remote_debug_port_message(bridge: any, message: any): void {
+function hs_game_handle_remote_debug_port_message(bridge: GameDebugBridge, message: GamePortMessage): void {
   if (!hs_game_is_remote_debug_port_message(message)) {
     return;
   }
@@ -265,7 +331,7 @@ function hs_game_handle_remote_debug_port_message(bridge: any, message: any): vo
   }
 }
 
-function hs_game_announce_remote_debug_connected(bridge: any): void {
+function hs_game_announce_remote_debug_connected(bridge: GameDebugBridge): void {
   if (bridge.isConnectedAnnounced) {
     return;
   }
@@ -279,7 +345,7 @@ function hs_game_announce_remote_debug_connected(bridge: any): void {
   }, undefined);
 }
 
-function hs_game_handle_remote_debug_message_event(bridge: any, eventData: any): void {
+function hs_game_handle_remote_debug_message_event(bridge: GameDebugBridge, eventData: GameDebugEvent): void {
   if (!eventData || !eventData.message) {
     return;
   }
@@ -291,7 +357,7 @@ function hs_game_handle_remote_debug_message_event(bridge: any, eventData: any):
   hs_game_handle_debug_message(bridge.client, eventData, bridge.runtime, bridge.exampleGames, bridge.screenSize, bridge.inputManager, bridge.controlManager);
 }
 
-function hs_game_handle_remote_debug_error_event(bridge: any, eventData: any): void {
+function hs_game_handle_remote_debug_error_event(bridge: GameDebugBridge, eventData: GameDebugEvent): void {
   if (!eventData || !eventData.message) {
     return;
   }
@@ -303,7 +369,7 @@ function hs_game_handle_remote_debug_error_event(bridge: any, eventData: any): v
   console.warn('[roku-game] remote debug websocket error ' + message);
 }
 
-function hs_game_is_remote_debug_port_message(message: any): boolean {
+function hs_game_is_remote_debug_port_message(message: GamePortMessage): message is GameDebugPortMessage {
   if (!message || Type(message) !== 'roAssociativeArray' || !message.id) {
     return false;
   }
@@ -321,16 +387,16 @@ function hs_game_is_roku_input_message(message: any): boolean {
   return Type(message) === 'roUniversalControlEvent';
 }
 
-function hs_game_is_screen_close_message(message: any): boolean {
+function hs_game_is_screen_close_message(message: unknown): boolean {
   if (!message) {
     return false;
   }
-  return Type(message) === 'roScreenEvent' && message.isScreenClosed();
+  return Type(message) === 'roScreenEvent' && (message as { isScreenClosed(): boolean }).isScreenClosed();
 }
 
 function hs_game_handle_debug_message(
-  client: any,
-  eventData: any,
+  client: GameDebugSocket,
+  eventData: GameDebugEvent,
   runtime: GameRuntime,
   exampleGames: ExampleGamesController,
   screenSize: { width: number; height: number },
@@ -379,7 +445,9 @@ function hs_game_handle_debug_message(
   }, command.id);
 }
 
-function hs_game_dispatch_debug_key_event(inputManager: GameInputAdapterManager, message: any): any {
+function hs_game_dispatch_debug_key_event(inputManager: GameInputAdapterManager, message: GameDebugCommand['message']): {
+  success: boolean; error?: string; key?: string; pressed?: boolean; buttonCode?: number;
+} {
   const payload = hs_game_debug_payload(message);
   if (!payload || !payload.key) {
     return { success: false, error: 'SendKeyEvent requires key' };
@@ -402,7 +470,7 @@ function hs_game_dispatch_debug_key_event(inputManager: GameInputAdapterManager,
   return { success: true, key: String(payload.key), pressed: payload.pressed, buttonCode };
 }
 
-function hs_game_debug_payload(message: any): any {
+function hs_game_debug_payload(message: GameDebugCommand['message']): GameDebugPayload | undefined {
   if (!message) {
     return undefined;
   }
@@ -432,12 +500,12 @@ function hs_game_debug_key_code(key: string): number {
   return -1;
 }
 
-function hs_game_parse_debug_command(eventData: any): any {
+function hs_game_parse_debug_command(eventData: GameDebugEvent): GameDebugCommand | undefined {
   if (!eventData) {
     return undefined;
   }
   if (eventData.command) {
-    return eventData;
+    return eventData as GameDebugCommand;
   }
   if (typeof eventData.message !== 'string') {
     return undefined;
@@ -449,7 +517,7 @@ function hs_game_parse_debug_command(eventData: any): any {
   }
 }
 
-function hs_game_debug_send(client: any, command: string, data: any, id: string | undefined): void {
+function hs_game_debug_send(client: GameDebugSocket, command: string, data: unknown, id: string | undefined): void {
   client.send(JSON.stringify({
     id: id,
     command: command,
@@ -460,7 +528,7 @@ function hs_game_debug_send(client: any, command: string, data: any, id: string 
 function hs_game_debug_state(
   runtime: GameRuntime,
   exampleGames: ExampleGamesController,
-  screenSize: any,
+  screenSize: { width: number; height: number },
   controlManager: Hs2dControlInputManager
 ): any {
   const gameDebugState = exampleGames.getDebugState();
@@ -494,12 +562,12 @@ function hs_game_hosanna2d_snapshot(runtime: GameRuntime): any {
   return undefined;
 }
 
-function hs_game_remote_debug_config(): any {
+function hs_game_remote_debug_config(): GameDebugConfig | undefined {
   const config = hs_game_build_config();
   return config ? config.remoteDebug : undefined;
 }
 
-function hs_game_build_config(): any {
+function hs_game_build_config(): GameBuildConfig | undefined {
   try {
     const text = ReadAsciiFile('pkg:/assets/meta/build-config.json');
     return JSON.parse(text);
@@ -553,14 +621,14 @@ function hs_game_launch_game_id(launchArgs: object): string {
 
 function hs_game_asset_base_url(): string {
   const config = hs_game_build_config();
-  const gameConfig = config ? (config as { game?: { assetBaseUrl?: string } }).game : undefined;
+  const gameConfig = config ? config.game : undefined;
   const assetBaseUrl = gameConfig ? gameConfig.assetBaseUrl : undefined;
   return typeof assetBaseUrl === 'string' ? assetBaseUrl : '';
 }
 
 function hs_game_device_ip_address(): string {
   try {
-    const deviceInfo = CreateObject<any>('roDeviceInfo');
+    const deviceInfo = CreateObject<ISGRODeviceInfo>('roDeviceInfo');
     const addrs = deviceInfo.GetIPAddrs() as Record<string, string | undefined>;
     const ip = hs_game_select_device_ip_address(addrs);
     if (ip !== '') return ip;
@@ -688,7 +756,7 @@ class RokuGameScreen implements GameScreen {
     return this.screen.DrawScaledObject(x, y, scaleX, scaleY, source);
   }
 
-  DrawRotatedObject(x: number, y: number, angle: number, source: any): boolean {
+  DrawRotatedObject(x: number, y: number, angle: number, source: GameDrawableSource): boolean {
     // Parity with the web bridge (WebDraw2D.DrawRotatedObject): web rotates
     // the image about the CENTER of its destination rect, positive angles
     // clockwise, with the unrotated top-left at (x, y). Roku's native

@@ -20,6 +20,7 @@ import {
   HosannaBlasterGame,
   HosannaBlasterInputState,
   HosannaBlasterPlayerConfig,
+  type HosannaBlasterPlayerSnapshot,
   HosannaBlasterSnapshot,
   HosannaBlasterSound,
 } from './HosannaBlasterGame';
@@ -223,7 +224,7 @@ export class HosannaBlasterGameController implements GameController {
   private getControllerState(playerIndex: number): Record<string, string | number | boolean> {
     const gamePlayerIndex = this.context.controlManager?.getGamePlayerIndexForControllerSlot(playerIndex) ?? playerIndex;
     const config = this.getHumanConfigForController(gamePlayerIndex);
-    let player = undefined;
+    let player: HosannaBlasterPlayerSnapshot | undefined = undefined;
     if (config) {
       for (let i = 0; i < this.latestSnapshot.players.length; i++) {
         if (this.latestSnapshot.players[i].id === config.id) { player = this.latestSnapshot.players[i]; break; }

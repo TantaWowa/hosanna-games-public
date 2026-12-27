@@ -125,8 +125,8 @@ describe('Roku game launcher', () => {
 
   it('handles Roku screen close events in the game loop', () => {
     expect(source).toContain('if (hs_game_is_screen_close_message(message))');
-    expect(source).toContain('function hs_game_is_screen_close_message(message: any): boolean');
-    expect(source).toContain("return Type(message) === 'roScreenEvent' && message.isScreenClosed()");
+    expect(source).toContain('function hs_game_is_screen_close_message(message: unknown): boolean');
+    expect(source).toContain("return Type(message) === 'roScreenEvent' && (message as { isScreenClosed(): boolean }).isScreenClosed()");
   });
 
   it('boots to the games menu unless launchArgs.game requests a game', () => {
@@ -199,7 +199,7 @@ describe('Roku game launcher', () => {
     expect(rokuAudioSource).toContain('rokuGameAudioUri(state.bundleId, asset)');
     expect(rokuAudioSource).toContain('function packagedRokuGameAudioUri(url: string)');
     expect(rokuAudioSource).toContain("return 'pkg:' + url.substring(assetBundleIndex)");
-    expect(rokuAudioSource).toContain("const musicPlayer = CreateObject<any>('roAudioPlayer')");
+    expect(rokuAudioSource).toContain("const musicPlayer = CreateObject<ISGROAudioPlayer>('roAudioPlayer')");
     expect(rokuAudioSource).toContain('return new RokuGameAudioResource(resource, new RokuGameAudioTriggerBudget(35))');
     expect(rokuAudioSource).not.toContain('const sfxBudget = new RokuGameAudioTriggerBudget(180)');
     expect(rokuAudioSource).toContain('const isMusic = streams === 1 || isRokuGameMusicKey(key) || isRokuGameMusicUri(uri)');
@@ -213,7 +213,7 @@ describe('Roku game launcher', () => {
     expect(rokuAudioSource).toContain('return new RokuGameMusicResource(musicPlayer, uri)');
     expect(rokuAudioSource).toContain('this.player.SetContentList([{ url: this.uri }])');
     expect(rokuAudioSource).toContain('this.player.SetLoop(true)');
-    expect(rokuAudioSource).toContain("const resource = CreateObject<any>('roAudioResource', uri)");
+    expect(rokuAudioSource).toContain("const resource = CreateObject<RokuSoundEffect>('roAudioResource', uri)");
     expect(rokuAudioSource).toContain('void streams');
     expect(rokuAudioSource).toContain('this.maxStreams = Math.max(1, this.readMaxStreams(resource))');
     expect(rokuAudioSource).toContain('GetMaxStreams(): number');
@@ -257,7 +257,7 @@ describe('Roku game launcher', () => {
   });
 
   it('uses raw source-root websocket support for Roku game remote debug', () => {
-    expect(source).toContain('declare function WebSocketClient(): any');
+    expect(source).toContain('declare function WebSocketClient(): GameDebugSocket | undefined');
     expect(source).toContain('const client = WebSocketClient()');
     expect(source).toContain('client.set_message_port(port)');
     expect(source).toContain('bridge.client.run()');
@@ -309,7 +309,7 @@ describe('Roku game launcher', () => {
 
   it('uses roDeviceInfo IP addresses for paired-controller URLs', () => {
     expect(source).toContain('host: hs_game_device_ip_address()');
-    expect(source).toContain("const deviceInfo = CreateObject<any>('roDeviceInfo')");
+    expect(source).toContain("const deviceInfo = CreateObject<ISGRODeviceInfo>('roDeviceInfo')");
     expect(source).toContain('deviceInfo.GetIPAddrs()');
     expect(source).toContain("const adapterNames = ['eth0', 'eth1', 'wlan0']");
   });
